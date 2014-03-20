@@ -1,3 +1,3 @@
 Welcome to the cornerstone wiki!
 
-(ImageIds) [imageids]
+[ImageIds](imageids)
