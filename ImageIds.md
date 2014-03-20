@@ -22,9 +22,9 @@ Here are some examples:
 
 **Proprietary database rowid based**
 
-`custom2://server?rowId=1353056`
+`custom2://server/1353056`
 
 **Proprietary file based**
 
-`custom3://server?fileId=%2Fpathologyimages%2F12345.jpg`
+`custom3://server/pathologyimages/12345.jpg`
 
