@@ -2,6 +2,8 @@ Since cornerstone supports the display of DICOM and non DICOM images stored in a
 
 A special case exists for WADO based access where the url scheme of http or https is considered a WADO url.  
 
+NOTE: The live examples use the url scheme 'example' which tells cornerstone to use the pixel data embedded in the example code
+
 Here are some examples:
 
 **WADO**
