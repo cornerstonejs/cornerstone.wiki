@@ -1,6 +1,6 @@
 Welcome to the cornerstone wiki!
 
 * [Architecture](architecture)
-* [ImageIds and ImageLoaders](imageids)
+* [ImageIds and ImageLoaders](ImageIds-and-ImageLoaders)
 * [Viewport](viewport)
 * [Image Object](image)
