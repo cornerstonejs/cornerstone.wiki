@@ -13,8 +13,8 @@ Layers
 ------
 Still thinking through this, but the following layers are starting to emerge:
 
-CornerstoneCore - core logic to deal with rendering images - VOI LUT, etc.
-Cornerstone - This layer users CornerstoneCore and provides an API for web developers to use to display images
-ImageLoaders - This layer includes all ImageLoader plugins that allow cornerstone to communicate with different image archives using different protocols.  A user of cornerstone could use one of the ImageLoaders included with cornerstone or write there own.
-Tools - A set of common tools such as window/level, zoom, pan, scroll, measurement, etc that can be added to a cornerstone image.  These tools are optional and not required to use cornerstone allowing a web developer to create their own interaction paradigm if required.
-Cornerstone Server - A server which returns pixel data to cornerstone in a high performance manner.  This layer is not required and may not even be needed depending upon how well WADO performs or perhaps we can extend an existing DICOM server like orthanc or dcm4chee to meet our performance needs.
+* CornerstoneCore - core logic to deal with rendering images - VOI LUT, etc.
+* Cornerstone - This layer users CornerstoneCore and provides an API for web developers to use to display images
+* ImageLoaders - This layer includes all ImageLoader plugins that allow cornerstone to communicate with different image archives using different protocols.  A user of cornerstone could use one of the ImageLoaders included with cornerstone or write there own.
+* Tools - A set of common tools such as window/level, zoom, pan, scroll, measurement, etc that can be added to a cornerstone image.  These tools are optional and not required to use cornerstone allowing a web developer to create their own interaction paradigm if required.
+* Cornerstone Server - A server which returns pixel data to cornerstone in a high performance manner.  This layer is not required and may not even be needed depending upon how well WADO performs or perhaps we can extend an existing DICOM server like orthanc or dcm4chee to meet our performance needs.
