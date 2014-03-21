@@ -1,4 +1,4 @@
 Welcome to the cornerstone wiki!
 
-[ImageIds](imageids)
-[Viewport](viewport)
+* [ImageIds](imageids)
+* [Viewport](viewport)
