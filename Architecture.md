@@ -8,5 +8,6 @@ Some miscellaneous thoughts on the architecture
 * Asynchronous APIs should leverage the deferred pattern to return promises that callers can use to properly handle success and failure conditions.  The excellent [Cujo.js when library](https://github.com/cujojs/when) has great documentation about this (and will probably be used by cornerstone along with the rest library, cujo and curl)
 * The API should present a simplified view of the medical imaging domain to make it easier for developers to work with.  For example, pixel data could be returned in modality units (e.g. hounsfield for CT) so the developer doesn't have to deal with applying rescale slope/intercept, masking pixel padding value, applying luts or dealing with overlays in the upper bits of the pixel.  Color images would always be returned as RGB.
 * The API should embrace the design of the web and not work against it.  HTML should be used for structure, CSS for appearance and javascript for logic.
+* Cornerstone should avoid pollution of the global name space through proper use of the [javascript module pattern](http://www.adequatelygood.com/JavaScript-Module-Pattern-In-Depth.html).  Integration with other javascript module designs such as [AMD](http://en.wikipedia.org/wiki/Asynchronous_module_definition) and [CommonJS](http://wiki.commonjs.org/wiki/CommonJS) should be possible but not required.
 
 
