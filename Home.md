@@ -7,7 +7,7 @@
 * [Image Object](image)
 
 ## Tools
-* [Tools](tools)
+* [Design goals and status](tools)
 * [Pixel Coordinate System](pixel-coordinate-system)
 * [Drawing geometry with tools](Drawing-Geometry-With-Tools)
 * [Drawing text with tools](Drawing-Text-With-Tools)
