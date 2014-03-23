@@ -4,3 +4,4 @@ Welcome to the cornerstone wiki!
 * [ImageIds and ImageLoaders](ImageIds-and-ImageLoaders)
 * [Viewport](viewport)
 * [Image Object](image)
+* [Tools](tools)
