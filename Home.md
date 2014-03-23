@@ -4,6 +4,8 @@ Welcome to the cornerstone wiki!
 * [ImageIds and ImageLoaders](ImageIds-and-ImageLoaders)
 * [Viewport](viewport)
 * [Image Object](image)
+
 * [Tools](tools)
 * [Pixel Coordinate System](pixel-coordinate-system)
+* [Drawing geometry with tools](Drawing-Geometry-With-Tools)
 * [Drawing text with tools](Drawing-Text-With-Tools)
