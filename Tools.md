@@ -2,7 +2,7 @@ The tools are currently being designed - this page captures my notes on the desi
 
 Design goals for tools:
 * Tools will draw themselves using HTML5 Canvas calls
-* Tools usually work in the image coordinate system and it should be easy for them to draw with canvas in that coordinate system.  
+* Tools usually work in the (Pixel Coordinate System) [pixel-coordinate-system] and it should be easy for them to draw with canvas in that coordinate system.  
 * A cornerstone tools library should provide functionality to make it easier to write tools - but use of such functionality should not be required.  For example:
   * drawing "handles" which can adjust measurement tools
   * drawing text so it doesn't overlap the measurement itself (maybe with a line connecting it to an anchor on the measurement)
@@ -10,8 +10,8 @@ Design goals for tools:
 
 Some issues with the current implementation:
 * The tools are currently using jquery mainly for mouse event handling.  We may want to capture the events ourself and drop jquery to minimize dependencies.
-* The canvas context that is passed to the tools via the CornerstoneImageRendered event is already setup to be in the image coordinate system.  This is convenient for developers but has a few issues
-  * A tool could potentially alter the canvas context transformation matrix while rendering and not reset it. This would cause subsequent tools to render incorrectly.  A possible fix here is to have the tools call a function to reset the transformation matrix to the image coordinate system before rendering.  Will need to test how much overhead this would have (I suspect it will be low)
+* The canvas context that is passed to the tools via the CornerstoneImageRendered event is already setup to be in the (Pixel Coordinate System) [pixel-coordinate-system].  This is convenient for developers but has a few issues
+  * A tool could potentially alter the canvas context transformation matrix while rendering and not reset it. This would cause subsequent tools to render incorrectly.  A possible fix here is to have the tools call a function to reset the transformation matrix to the (Pixel Coordinate System) [pixel-coordinate-system] before rendering.  Will need to test how much overhead this would have (I suspect it will be low)
   * Canvas does not support fractional text point sizes when rendering so the text does not look good at high levels of magnification.  A possible fix here is to use a different transformation matrix when drawing text - one that is maybe 1/10th the zoom of the pixel data.  Tool authors would have to take this different scaling into account so instead of drawing text at 10,10 it would be at 100,100
 * Tool specific data associated with an enabled element is currently managed by the tool itself.  This data can be cleaned up by explicitly disabling the tool, but memory leaks will occur if this is not done.  There is probably a better way to manage this data and ensure it is cleaned up.
 * Currently just have an enable and disable.  Disable completely removes the tool - we should have another function to keep the drawn tools around but unhook the mouse button so new ones are not created
