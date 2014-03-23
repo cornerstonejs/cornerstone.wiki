@@ -7,6 +7,7 @@
 * [Image Object](image)
 * [Viewport](viewport)
 * [Pixel Coordinate System](pixel-coordinate-system)
+* [Image Stack](image-stack)
 
 ## Tools
 * [Tools Design goals and status](Tools-Design-Goals-and-Status)
