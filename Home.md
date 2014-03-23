@@ -2,7 +2,7 @@
 
 ## Overview
 * [Architecture](architecture)
-* [ImageIds](ImageIds-and-ImageLoaders)
+* [ImageIds](ImageIds)
 * [ImageLoaders](ImageLoader)
 * [Viewport](viewport)
 * [Image Object](image)
