@@ -16,3 +16,8 @@ Some issues with the current implementation:
 * Tool specific data associated with an enabled element is currently managed by the tool itself.  This data can be cleaned up by explicitly disabling the tool, but memory leaks will occur if this is not done.  There is probably a better way to manage this data and ensure it is cleaned up.
 * Currently just have an enable and disable.  Disable completely removes the tool - we should have another function to keep the drawn tools around but unhook the mouse button so new ones are not created
 * Zoom tool should center the zoom where the mouse button is
+* We should make the tools configurable to support a few different interaction paradigms
+  * Whether rolling the mouse wheel forward zooms you in or out
+  * Whether moving up zooms you in or zooms you out
+  * Mapping of horizontal/vertical movements to window width/window center
+  * Mouse wheel up to scroll/cine forward or back
