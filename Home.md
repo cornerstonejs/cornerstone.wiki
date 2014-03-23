@@ -2,6 +2,7 @@
 
 ## Overview
 * [Architecture](architecture)
+* [Enabled Elements](enabled-element)
 * [ImageIds](ImageIds)
 * [ImageLoaders](ImageLoader)
 * [Image Object](image)
