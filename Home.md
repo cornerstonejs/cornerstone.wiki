@@ -5,9 +5,9 @@
 * [ImageIds and ImageLoaders](ImageIds-and-ImageLoaders)
 * [Viewport](viewport)
 * [Image Object](image)
+* [Pixel Coordinate System](pixel-coordinate-system)
 
 ## Tools
 * [Design goals and status](Tools-Design-Goals-and-Status)
-* [Pixel Coordinate System](pixel-coordinate-system)
 * [Drawing geometry with tools](Drawing-Geometry-With-Tools)
 * [Drawing text with tools](Drawing-Text-With-Tools)
