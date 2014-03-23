@@ -1,7 +1,7 @@
 A DOM element can be [Enabled Elements](enabled) in cornerstone by specifying the following attributes in markup:
 
-* data-cornerstoneEnabled="true" - tells cornerstone to make this element [Enabled Elements](enabled)
-* data-cornerstoneImageId="imageId" - tells cornerstone the [ImageId](ImageIds) to display
+* data-cornerstoneEnabled="true" - marks this element as an [Enabled Element](enabled)
+* data-cornerstoneImageId="imageId" - The [ImageId](ImageIds) to display (String)
 
 The following attributes are optional and used to specify [viewport](viewport) properties:
 
