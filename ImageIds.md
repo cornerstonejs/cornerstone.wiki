@@ -1,9 +1,9 @@
-A cornerstone imageId is a URL which identifies a single image for cornerstone to display.  The URL scheme in the imageId is used by cornerstone to determine which (ImageLoader)[ImageLoader] plugin to call to actually load the image.  This strategy allows cornerstone to simultaneously display multiple images obtained with different protocols from different servers.  For example, cornerstone could display a CT image obtained via WADO along side a dermatology JPEG image stored on a local web server.
+A cornerstone imageId is a URL which identifies a single image for cornerstone to display.  The URL scheme in the imageId is used by cornerstone to determine which [ImageLoader](ImageLoader) plugin to call to actually load the image.  This strategy allows cornerstone to simultaneously display multiple images obtained with different protocols from different servers.  For example, cornerstone could display a CT image obtained via WADO along side a dermatology JPEG image stored on a local web server.
 
-Cornerstone does not specify what the contents of the URL are - it is up to the (ImageLoader)[ImageLoader] to define the contents of the URL so it can locate the image.  For example, a proprietary (ImageLoader)[ImageLoader] plugin could be written to talk to a proprietary server and lookup images using a GUID, filename or database row id.
+Cornerstone does not specify what the contents of the URL are - it is up to the [ImageLoader](ImageLoader) to define the contents of the URL so it can locate the image.  For example, a proprietary [ImageLoader](ImageLoader) plugin could be written to talk to a proprietary server and lookup images using a GUID, filename or database row id.
 
 
-Here are some examples of what an imageId would look like for different (ImageLoader)[ImageLoader] plugins:
+Here are some examples of what an imageId would look like for different [ImageLoader](ImageLoader) plugins:
 
 **WADO**
 ```
