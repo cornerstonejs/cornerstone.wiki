@@ -19,4 +19,3 @@ Things to consider:
 2. Add markup attributes to active tools
 3. Combine data-cornerstoneViewportWindowWidth with data-cornerstoneViewportWindowCenter
 4. Combine data-cornerstoneViewportCenterX with data-cornerstoneViewportCenterY
-5.
