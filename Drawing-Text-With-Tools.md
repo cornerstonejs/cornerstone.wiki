@@ -9,5 +9,6 @@ To address these issues, the function `setToFontCoordinateSystem()` was created 
 * fontScale - the actual scale applied to the transformation matrix from the [Pixel Coordinate System](pixel-coordinate-system).  Divide coordinates in the Pixel Coordinate System by this number to convert them to the transformation matrix applied by setToFontCoordinateSystem()
 
 A common strategy for a tool woudl be to:
+
 1. Call `setToPixelCoordinateSystem()` to set the canvas context to the [Pixel Coordinate System](pixel-coordinate-system) and draw geometry.
 2. Call `setToFontCoordinateSystem()` and draw text.
