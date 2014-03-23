@@ -2,7 +2,8 @@
 
 ## Overview
 * [Architecture](architecture)
-* [ImageIds and ImageLoaders](ImageIds-and-ImageLoaders)
+* [ImageIds](ImageIds-and-ImageLoaders)
+* [ImageLoaders](ImageLoader)
 * [Viewport](viewport)
 * [Image Object](image)
 * [Pixel Coordinate System](pixel-coordinate-system)
