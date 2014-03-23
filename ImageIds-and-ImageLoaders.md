@@ -9,26 +9,50 @@ NOTE: It is anticipated that a WADO ImageLoader plugin will be created to allow 
 Here are some examples of what an imageId would look like for different ImageLoader plugins:
 
 **WADO**
-
-`http://www.medical-webservice.st/RetrieveDocument?requestType=WADO&studyUID=1.2.250.1.59.40211.12345678.678910&seriesUID=1.2.250.1.59.40211.789001276.14556172.67789&objectUID=1.2.250.1.59.40211.2678810.87991027.899772.2&contentType=application%2Fdicom&transferSyntax=1.2.840.10008.1.2.4.50 `
+```
+http://www.medical-webservice.st/RetrieveDocument?
+requestType=WADO&studyUID=1.2.250.1.59.40211.12345678.678910
+&seriesUID=1.2.250.1.59.40211.789001276.14556172.67789
+&objectUID=1.2.250.1.59.40211.2678810.87991027.899772.2
+&contentType=application%2Fdicom&transferSyntax=1.2.840.10008.1.2.4.50
+```
 
 **DICOM CGET**
+A 'dicomcget' image loader could work with a server to issue a DICOM CGET command to retrieve the
+image and then return it to cornerstone:
 
-`dicomcget://pacsarchive:104?studyUid=1.2.250.1.59.40211.12345678.678910&seriesUid=1.2.250.1.59.40211.789001276.14556172.67789&instanceUid=1.2.250.1.59.40211.2678810.87991027.899772.2&frame=0`
+```
+dicomcget://www.medical-webservice.st/RetrieveDocument?
+requestType=WADO&studyUID=1.2.250.1.59.40211.12345678.678910
+&seriesUID=1.2.250.1.59.40211.789001276.14556172.67789
+&objectUID=1.2.250.1.59.40211.2678810.87991027.899772.2
+&contentType=application%2Fdicom&transferSyntax=1.2.840.10008.1.2.4.50
+```
 
 **DICOM CMOVE**
-
-`dicomcmove://pacsarchive:104?studyUid=1.2.250.1.59.40211.12345678.678910&seriesUid=1.2.250.1.59.40211.789001276.14556172.67789&instanceUid=1.2.250.1.59.40211.2678810.87991027.899772.2&frame=0`
+A 'dicomcmove' image loader could work with a server to issue a DICOM CMOVE command to retrieve the
+image and then return it to cornerstone:
+```
+dicomcmove://www.medical-webservice.st/RetrieveDocument?
+requestType=WADO&studyUID=1.2.250.1.59.40211.12345678.678910
+&seriesUID=1.2.250.1.59.40211.789001276.14556172.67789
+&objectUID=1.2.250.1.59.40211.2678810.87991027.899772.2
+&contentType=application%2Fdicom&transferSyntax=1.2.840.10008.1.2.4.50
+```
 
 **Proprietary GUID based**
+An image loader could take a GUID and request that a server look it up in the database to find the path to the image on disk and
+then return the pixel data to cornerstone:
 
 `custom1://server?imageId=38120cae-bdcd-4102-b799-c8b9965d3421`
 
 **Proprietary database rowid based**
+An image loader could take a row id and request that a server look it up in the database to find the path to the image on disk and then return the pixel data to cornerstone:
 
 `custom2://server/1353056`
 
 **Proprietary file based**
+An image loader could take a file path and request that a server return the pixel data for it to cornerstone:
 
 `custom3://server/dermataologyImages/room10/12345.jpg`
 
