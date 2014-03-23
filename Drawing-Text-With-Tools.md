@@ -9,7 +9,12 @@ To address these issues, the function `setToFontCoordinateSystem()` was created 
 * lineHeight - the height of a line at that font size.  This is useful when you need to draw multiple lines of text as the distance between them varies depending upon the viewport scale
 * fontScale - the actual scale applied to the transformation matrix from the [Pixel Coordinate System](pixel-coordinate-system).  Divide coordinates in the Pixel Coordinate System by this number to convert them to the transformation matrix applied by setToFontCoordinateSystem()
 
-A common strategy for a tool woudl be to:
+NOTE: `setToFontCoordinateSystem()` currently takes the desired on screen font size as a parameter,
+need to decide if we should remove this and always return it relative to 15px or allow the 
+developer to specify the desired on screen size as a parameter.  They could just scale the font
+size by 25% if they want it bigger.
+
+A common strategy for a tool would be to:
 
 1. Call `setToPixelCoordinateSystem()` to set the canvas context to the [Pixel Coordinate System](pixel-coordinate-system) and draw geometry.
 2. Call `setToFontCoordinateSystem()` and draw text.
