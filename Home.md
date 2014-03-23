@@ -8,6 +8,6 @@
 * [Pixel Coordinate System](pixel-coordinate-system)
 
 ## Tools
-* [Design goals and status](Tools-Design-Goals-and-Status)
+* [Tools Design goals and status](Tools-Design-Goals-and-Status)
 * [Drawing geometry with tools](Drawing-Geometry-With-Tools)
 * [Drawing text with tools](Drawing-Text-With-Tools)
