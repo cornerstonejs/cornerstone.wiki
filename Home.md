@@ -1,13 +1,12 @@
-
 **Note - cornerstone is undergoing active development and the following documentation may not be 100% accurate or in sync with what is in the code.  Reader beware!**
 
-# Overview
+## Overview
 * [Architecture](architecture)
 * [ImageIds and ImageLoaders](ImageIds-and-ImageLoaders)
 * [Viewport](viewport)
 * [Image Object](image)
 
-# Tools
+## Tools
 * [Tools](tools)
 * [Pixel Coordinate System](pixel-coordinate-system)
 * [Drawing geometry with tools](Drawing-Geometry-With-Tools)
