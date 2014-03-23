@@ -6,7 +6,7 @@ Design goals for tools:
 * A cornerstone tools library should provide functionality to make it easier to write tools - but use of such functionality should not be required.  For example:
   * drawing "handles" which can adjust measurement tools
   * drawing text so it doesn't overlap the measurement itself (maybe with a line connecting it to an anchor on the measurement)
-  * 
+  * viewport scale independent font scaling
 
 Some issues with the current implementation:
 * The tools are currently using jquery mainly for mouse event handling.  We may want to capture the events ourself and drop jquery to minimize dependencies.
