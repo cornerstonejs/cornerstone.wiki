@@ -7,9 +7,9 @@ In cornerstone, an _enabled element_ is an HTML DOM node (typically a DIV) which
 
 Building on this, a web developer could optionally do the following:
 
-1. Specify [Viewport](viewport) parameters such as window width/window center, zoom and pan
+1. Specify [Viewport](viewport) parameters such as window width/window center, zoom and pan.  This can be done via [markup embedded in the HTML](markup) or with javascript via the [setViewport api call](setViewport-api)
 2. Listen for the [CornerstoneImageRendered event](CornerstoneImageRendered-Event)so it can draw on the image (e.g. annotations)
-3. Add any of the tools included with CornerStone to make the image interactive (e.g. pan, zoom, measure)
+3. Add any of the [tools included with CornerStone](cornerstone-tools) to make the image interactive (e.g. pan, zoom, measure)
 4. Listen to the [CornerstoneViewportUpdated event](CornerstoneViewportUpdated-Event)event so it can be aware of changes to the images [Viewport](viewport) properties
-5. Implement a custom tool that integrates tightly with the image
+5. Implement a [custom tool](custom-tool-howto) that integrates tightly with the image
 6. Implement a custom [ImageLoader](ImageLoader) that can retrieve images from a web server 
