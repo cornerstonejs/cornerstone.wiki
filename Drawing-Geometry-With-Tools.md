@@ -4,11 +4,13 @@ One thing to keep in mind is the on screen line width is based on the scale of t
 
 To draw lines with a consistent on screen line width, you must take into account the image viewport zoom:
 
-`function onImageRendered(e) {`
-  `cornerstoneCore.setToPixelCoordinateSystem(e.detail.enabledElement, e.detail.canvasContext);  `
-  `var context = e.detail.context;`
-  `context.beginPath();  `
-  `context.lineWidth = 1 / e.detail.viewport.scale;`
-  `context.rect(10,10,10,10);`
-  `context.stroke();`
-`}`
+```
+function onImageRendered(e) {
+   cornerstoneCore.setToPixelCoordinateSystem(e.detail.enabledElement, e.detail.canvasContext);  
+   var context = e.detail.context;
+   context.beginPath(); 
+   context.lineWidth = 1 / e.detail.viewport.scale;
+   context.rect(10,10,10,10);
+   context.stroke();
+ }
+```
