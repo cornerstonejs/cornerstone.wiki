@@ -10,7 +10,6 @@ Design goals for tools:
 
 Some issues with the current implementation:
 * The tools are currently using jquery mainly for mouse event handling.  We may want to capture the events ourself and drop jquery to minimize dependencies.
-* Tool specific data associated with an enabled element is currently managed by the tool itself.  This data can be cleaned up by explicitly disabling the tool, but memory leaks will occur if this is not done.  There is probably a better way to manage this data and ensure it is cleaned up.
 * Currently just have an enable and disable.  Disable completely removes the tool - we should have another function to keep the drawn tools around but unhook the mouse button so new ones are not created
 * We should make the tools configurable to support a few different interaction paradigms
   * Whether rolling the mouse wheel forward zooms you in or out
