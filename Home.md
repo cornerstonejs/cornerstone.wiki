@@ -6,3 +6,4 @@ Welcome to the cornerstone wiki!
 * [Image Object](image)
 * [Tools](tools)
 * [Pixel Coordinate System](pixel-coordinate-system)
+* [Drawing text with tools](Drawing-Text-With-Tools)
