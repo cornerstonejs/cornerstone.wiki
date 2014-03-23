@@ -22,3 +22,4 @@ Some issues with the current implementation:
   * Mouse wheel up to scroll/cine forward or back
 * No plumbing for persistent tools.  You should be able to have more than one length measurement on the screen at the same time (and be able to delete or move them)
 * No plumbing for image specific tools.  If you scroll to the next image, the measurement stays on the screen.  This is desired in some cases, but not all.
+* No support for touch devices.  The same code logic should be sharable between mouse and touch based interactions
