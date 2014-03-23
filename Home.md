@@ -5,6 +5,7 @@ Welcome to the cornerstone wiki!
 * [Viewport](viewport)
 * [Image Object](image)
 
+# Tools
 * [Tools](tools)
 * [Pixel Coordinate System](pixel-coordinate-system)
 * [Drawing geometry with tools](Drawing-Geometry-With-Tools)
