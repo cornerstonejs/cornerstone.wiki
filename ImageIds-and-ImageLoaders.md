@@ -18,6 +18,7 @@ requestType=WADO&studyUID=1.2.250.1.59.40211.12345678.678910
 ```
 
 **DICOM CGET**
+
 A 'dicomcget' image loader could work with a server to issue a DICOM CGET command to retrieve the
 image and then return it to cornerstone:
 
@@ -30,6 +31,7 @@ requestType=WADO&studyUID=1.2.250.1.59.40211.12345678.678910
 ```
 
 **DICOM CMOVE**
+
 A 'dicomcmove' image loader could work with a server to issue a DICOM CMOVE command to retrieve the
 image and then return it to cornerstone:
 ```
@@ -41,17 +43,20 @@ requestType=WADO&studyUID=1.2.250.1.59.40211.12345678.678910
 ```
 
 **Proprietary GUID based**
+
 An image loader could take a GUID and request that a server look it up in the database to find the path to the image on disk and
 then return the pixel data to cornerstone:
 
 `custom1://server?imageId=38120cae-bdcd-4102-b799-c8b9965d3421`
 
 **Proprietary database rowid based**
+
 An image loader could take a row id and request that a server look it up in the database to find the path to the image on disk and then return the pixel data to cornerstone:
 
 `custom2://server/1353056`
 
 **Proprietary file based**
+
 An image loader could take a file path and request that a server return the pixel data for it to cornerstone:
 
 `custom3://server/dermataologyImages/room10/12345.jpg`
