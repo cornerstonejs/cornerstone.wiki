@@ -1,0 +1,5 @@
+Tools often need to manage state related to a specific image, [an image stack](Image-Stacks) or the [enabled element](enabled-element).  A few examples:
+
+1. A length measurement tool would use _image specific state management_ if the measurement only applied to a single [ImageId](ImageIds).  In this case, the length measurement would only appear when the image it is drawn on is visible.  It would not be visible if the user displayed a different [ImageId](ImageIds) in the [enabled element](enabled-element). 
+2. A ROI measurement would use _stack specific state management_ if the measurement applied to a [stack of images](Image-Stacks).  In this case, the ROI would maintain its position as the user changed to different [ImageIds](ImageIds) in the stack and recalculate itself.
+3. A flag indicating whether or not the tool is active on an enabled image would use enabled image specific state management.  In this case, the tool would be able to keep track if it is enabled on an [enabled element](enabled-element) regardless of which [ImageId](ImageIds) is currently being displayed.
