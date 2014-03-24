@@ -25,19 +25,27 @@ _Enable/Disable_
 * [removeEnabledElement](removeEnabledElement-api)
 * [getEnabledElement](getEnabledElement-api)
 * [addEnabledElement](addEnabledElement-api)
-
-_Element Data_
-* [getElementData](getElementData-api)
-* [removeElementData](removeElementData-api)
+* [enableAllElements](enableAllElements-api)
 
 _Viewport_
 * [setViewport](setViewport-api)
 * [getViewport](getViewport-api)
 * [fitToWindow](fitToWindow-api)
+* [showImage](showImage-api)
+* [replaceImage](replaceImage-api)
+* [updateImage](updateImage-api)
+* [pageToImage](pageToImage-api)
 
 _Image Loader_ 
 * [registerImageLoader](registerImageLoader-api)
 * [registerUnknownImageLoader](registerUnknownImageLoader-api)
 * [loadImage](loadImage-api)
+
+Pixel Data
+* [getStoredPixels](getStoredPixels-api)
+
+_Element Data (Tools)_
+* [getElementData](getElementData-api)
+* [removeElementData](removeElementData-api)
 
 
