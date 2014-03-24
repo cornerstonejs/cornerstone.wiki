@@ -42,3 +42,4 @@ A very simple DICOM Study Viewer displaying a CT Study with 1 series of 10 CT im
 * The most common scope is _ImageId specific_.  We may want to initially just implement this as it is simpler.
 * We could punt on the whole _stack specific_ scope and leave it up the tools to handle.  It should be possible to do with cornerstone, but not explicitly supported.
 * We may just need a simple opaque state management system that lets a tool store whatever it wants.  This would definitely be the simplest thing to implement and most flexible, but we would lose out on consistency between state management strategies between tools.
+* It occurred to me that doing anything stack related requires that we formally introduce the concept of a stack in cornerstone.  This may be tricky as there a different ways of handling stacks and there may not be a design that is both simple and meets everyones needs.
