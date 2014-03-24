@@ -3,7 +3,7 @@ The setViewport api call is used to modify [Viewport](viewport) properties for a
 `function setViewport(element, viewport);`
 
 Parameters:
-* element - the DOM element to [enable](enabled-element)
+* element - the DOM element of an [enabled element](enabled-element) to set the viewport of
 * viewport - an object with [viewport](viewport) properties
 
 Returns: Nothing
