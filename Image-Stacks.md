@@ -3,4 +3,4 @@ An image stack is collection of one or more images that are closely related.  Th
 All images in a stack must meet the following requirements:
 * Same rows and columns
 * Same rowPixelSpacing and columnPixelSpacing
-* All color or all grayscale
+* Same type of image (color or grayscale)
