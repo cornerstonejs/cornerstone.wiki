@@ -30,3 +30,6 @@ A very simple DICOM Study Viewer displaying a CT Study with 1 series of 10 CT im
 12. The rectangle tool CornerstoneImageUpdated event handler function is called and it looks in the tool state for any data related to this new imageId.  It doesn't find anything so nothing is rendered
 13. User clicks "Save" button to save the annotations associated with this study
 14. Viewer gets the tool state context and iterates over it looking for rectangle objects.  It finds the rectangle on image #2 (that was moved by the user in step #10), creates a new GSPS object and saves it to the server
+
+TODO:
+* It is possible that some persistent formats won't support stack specific scope.  Or if they do but the images they refer to don't exactly match the images in a stack.  This seems more like edge cases that we can push onto the tools and/or save/restore module layer to deal with.  
