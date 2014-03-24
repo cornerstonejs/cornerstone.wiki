@@ -14,3 +14,30 @@
 * [Tools Design goals and status](Tools-Design-Goals-and-Status)
 * [Drawing geometry with tools](Drawing-Geometry-With-Tools)
 * [Drawing text with tools](Drawing-Text-With-Tools)
+
+## API Reference
+_Events_
+* [CornerstoneImageRendered Event](CornerstoneImageRendered-Event)
+* [CornerstoneViewportUpdated Event](CornerstoneViewportUpdated-Event)
+
+_Enable/Disable_
+* [enable](enable-api)
+* [removeEnabledElement](removeEnabledElement-api)
+* [getEnabledElement](getEnabledElement-api)
+* [addEnabledElement](addEnabledElement-api)
+
+_Element Data_
+* [getElementData](getElementData-api)
+* [removeElementData](removeElementData-api)
+
+_Viewport_
+* [setViewport](setViewport-api)
+* [getViewport](getViewport-api)
+* [fitToWindow](fitToWindow-api)
+
+_Image Loader_ 
+* [registerImageLoader](registerImageLoader-api)
+* [registerUnknownImageLoader](registerUnknownImageLoader-api)
+* [loadImage](loadImage-api)
+
+
