@@ -8,7 +8,20 @@ NOTE: There are use cases for a tool to support both _ImageId specific_ or _stac
 
 Additionally, tools need a way to save and restore state to support persistent storage.  For example, it is envisioned that there will be modules capable of parsing formats such as DICOM GSPS, DICOM SR, AIM or proprietary and restoring tool state to display the annotations and measurements stored in those formats.  Likewise, it should be possible to save tool state into these formats.
 
-TODO: Some thoughts on design
+Some thoughts on the design
 * A tool state context is used to manage state across multiple enabled images.  This allows tool data to be shared between several different enabled images each of which could display the same ImageId (and therefore the same tool data).  Likewise, if one wanted to display the same ImageId in different enabled elements but not share tool state, separate tool state contexts could be used. 
 * a default tool state context should be created by cornerstone which is automatically used by enabled elements.  The developer would only need to create and setup tool state contexts if they needed more than one. (NOTE: doing this is certainly more convenient but does increase the chance of someone sharing tool state contexts when they shouldn't.  For example - if images from two different patients are displayed simultaneously, you probably wouldn't want a save of the tool context to include tool date from both patients)
 
+### DICOM GSPS Restore Workflow
+
+A very simple DICOM Study Viewer displaying a CT Study with 1 series of 10 CT images and one GSPS instance.  The GSPS has information about drawing a rectangle on image #2.
+
+1. User is at study worklist and clicks a study view
+2. Viewer obtains list of seriesUids and instanceUids with SopClassUid for the selected studyUid
+3. Viewer finds one GSPS instance (based on SopClassUid) and fetches it from the server
+4. Viewer parses the GSPS instance and sees a rectangle for image #2.  It creates a javascript object from the GSPS instance that contains the information needed by the rectangle tool.
+5. Viewer determines that a single CT series exists and creates a single enabled image to display it.
+6. Viewer calls enable on the newly created element showing image #1.  cornerstone fetches and displays image #1
+7. Viewer calls TBD api call to add the image #2 rectangle to the tool state context
+8. User scrolls the stack to image #2, cornerstone emits the CornerstoneImageUpdated event
+9. The rectangle tool CornerstoneImageUpdated event handler funtion is called and it looks in the tool state for any data related to this new imageId.  It finds the rectangle object created in step 4 and set in step 7 and renders it on the screen
