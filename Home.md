@@ -14,6 +14,7 @@
 * [Tools Design goals and status](Tools-Design-Goals-and-Status)
 * [Drawing geometry with tools](Drawing-Geometry-With-Tools)
 * [Drawing text with tools](Drawing-Text-With-Tools)
+* [State management](Tool-State-Management)
 
 ## API Reference
 _Events_
