@@ -32,4 +32,7 @@ A very simple DICOM Study Viewer displaying a CT Study with 1 series of 10 CT im
 14. Viewer gets the tool state context and iterates over it looking for rectangle objects.  It finds the rectangle on image #2 (that was moved by the user in step #10), creates a new GSPS object and saves it to the server
 
 TODO:
-* It is possible that some persistent formats won't support stack specific scope.  Or if they do but the images they refer to don't exactly match the images in a stack.  This seems more like edge cases that we can push onto the tools and/or save/restore module layer to deal with.  
+* It is possible that some persistent formats won't support stack specific scope.
+* It is possible that a persistent format has an annotation that is to be shared between multiple ImageIds but they want to show additional ImageIds in the stack that are not related.  (e.g. annotation is shared between first 5 images in a 10 image stack).  This seems like a fringe case and might make things more complex - we won't explicitly support it although it would be nice if such a scenario was possible with cornerstone
+* We may want to introduce the concept of a StackId to uniquely identify a collection of ImageIds.  NOTE that DICOM doesn't have a strong concept of a stack - images with the same SeriesUID are often stacked, but they may also be split up (e.g. MRI multi-echo series, CT multi-phase series, multi-frame instances in the same series, etc).
+
