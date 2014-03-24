@@ -12,7 +12,7 @@ Some thoughts on the design
 * A tool state context is used to manage state across multiple enabled images.  This allows tool data to be shared between several different enabled images each of which could display the same ImageId (and therefore the same tool data).  Likewise, if one wanted to display the same ImageId in different enabled elements but not share tool state, separate tool state contexts could be used. 
 * a default tool state context should be created by cornerstone which is automatically used by enabled elements.  The developer would only need to create and setup tool state contexts if they needed more than one. (NOTE: doing this is certainly more convenient but does increase the chance of someone sharing tool state contexts when they shouldn't.  For example - if images from two different patients are displayed simultaneously, you probably wouldn't want a save of the tool context to include tool date from both patients)
 
-### DICOM GSPS Restore Workflow
+### DICOM GSPS Restore and Save Workflow
 
 A very simple DICOM Study Viewer displaying a CT Study with 1 series of 10 CT images and one GSPS instance.  The GSPS has information about drawing a rectangle on image #2.
 
