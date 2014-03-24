@@ -10,13 +10,6 @@ NOTE: There may also be a difference between the state used during creation of a
 
 Additionally, tools need a way to save and restore state to support persistent storage.  For example, it is envisioned that there will be modules capable of parsing formats such as DICOM GSPS, DICOM SR, AIM or proprietary and restoring tool state to display the annotations and measurements stored in those formats.  Likewise, it should be possible to save tool state into these formats.
 
-Some thoughts on the design
-* A tool state context is used to manage state across multiple enabled images.  This allows tool data to be shared between several different enabled images each of which could display the same ImageId (and therefore the same tool data).  Likewise, if one wanted to display the same ImageId in different enabled elements but not share tool state, separate tool state contexts could be used. 
-* a default tool state context should be created by cornerstone which is automatically used by enabled elements.  The developer would only need to create and setup tool state contexts if they needed more than one. (NOTE: doing this is certainly more convenient but does increase the chance of someone sharing tool state contexts when they shouldn't.  For example - if images from two different patients are displayed simultaneously, you probably wouldn't want a save of the tool context to include tool date from both patients)
-* The most common scope is _ImageId specific_.  We may want to initially just implement this as it is simpler.
-* We could punt on the whole _stack specific_ scope and leave it up the tools to handle.  It should be possible to do with cornerstone, but not explicitly supported.
-* We may just need a simple opaque state management system that lets a tool store whatever it wants.  This would definitely be the simplest thing to implement and most flexible, but we would lose out on consistency between state management strategies between tools.
-
 ### DICOM GSPS Restore and Save Workflow
 
 A very simple DICOM Study Viewer displaying a CT Study with 1 series of 10 CT images and one GSPS instance.  The GSPS has information about drawing a rectangle on image #2.
@@ -36,8 +29,16 @@ A very simple DICOM Study Viewer displaying a CT Study with 1 series of 10 CT im
 13. User clicks "Save" button to save the annotations associated with this study
 14. Viewer gets the tool state context and iterates over it looking for rectangle objects.  It finds the rectangle on image #2 (that was moved by the user in step #10), creates a new GSPS object and saves it to the server
 
-TODO:
+### Issues
+
 * It is possible that some persistent formats won't support stack specific scope.
 * It is possible that a persistent format has an annotation that is to be shared between multiple ImageIds but they want to show additional ImageIds in the stack that are not related.  (e.g. annotation is shared between first 5 images in a 10 image stack).  This seems like a fringe case and might make things more complex - we won't explicitly support it although it would be nice if such a scenario was possible with cornerstone
 * We may want to introduce the concept of a StackId to uniquely identify a collection of ImageIds.  NOTE that DICOM doesn't have a strong concept of a stack - images with the same SeriesUID are often stacked, but they may also be split up (e.g. MRI multi-echo series, CT multi-phase series, multi-frame instances in the same series, etc).
 
+### Some thoughts on the design
+
+* A tool state context is used to manage state across multiple enabled images.  This allows tool data to be shared between several different enabled images each of which could display the same ImageId (and therefore the same tool data).  Likewise, if one wanted to display the same ImageId in different enabled elements but not share tool state, separate tool state contexts could be used. 
+* a default tool state context should be created by cornerstone which is automatically used by enabled elements.  The developer would only need to create and setup tool state contexts if they needed more than one. (NOTE: doing this is certainly more convenient but does increase the chance of someone sharing tool state contexts when they shouldn't.  For example - if images from two different patients are displayed simultaneously, you probably wouldn't want a save of the tool context to include tool date from both patients)
+* The most common scope is _ImageId specific_.  We may want to initially just implement this as it is simpler.
+* We could punt on the whole _stack specific_ scope and leave it up the tools to handle.  It should be possible to do with cornerstone, but not explicitly supported.
+* We may just need a simple opaque state management system that lets a tool store whatever it wants.  This would definitely be the simplest thing to implement and most flexible, but we would lose out on consistency between state management strategies between tools.
