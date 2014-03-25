@@ -13,6 +13,7 @@
 ## Tools
 * [Tools Introduction](Tools-Introduction)
 * [Tool States](Tool-States)
+* [Tool Data Context](Tool-Data-Context)
 * [Drawing geometry with tools](Drawing-Geometry-With-Tools)
 * [Drawing text with tools](Drawing-Text-With-Tools)
 * [Data Management](Tool-Data-Management)
