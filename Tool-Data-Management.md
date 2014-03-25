@@ -1,4 +1,4 @@
-Tools often have data associated with them.  For example, a length measurement tool might need to keep track of the starting and ending (pixel coordinates)[Pixel-Coordinate-System] of the length measurement and which [ImageId](ImageIds) it is associated with.  The cornerstone tools library addresses this by providing the following API functions to work with tool specific data:
+Tools often have data associated with them.  For example, a length measurement tool might need to keep track of the starting and ending [pixel coordinates](Pixel-Coordinate-System) of the length measurement and which [ImageId](ImageIds) it is associated with.  The cornerstone tools library addresses this by providing the following API functions to work with tool specific data:
 
 ***
 
