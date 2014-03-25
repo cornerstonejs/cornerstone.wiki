@@ -1,4 +1,31 @@
-Tools often need to manage state at different scopes - specifically _ImageId specific_, _stack specific_,  _enabled element specific_ and _global_.  A few examples:
+Tools often have data associated with them.  For example, a length measurement tool might need to keep track of the starting and ending (pixel coordinates)[Pixel-Coordinate-System] of the length measurement and which [ImageId](ImageIds) it is associated with.  The cornerstone tools library addresses this by providing the following API functions for the tool to call to access the tool specific data for the enabled image the tool is handling an event for:
+
+***
+
+The _addToolState_ api call is used to add tool specific data to the tool data context associated with an [enabled element](enabled-element)
+
+`function addToolState(element, toolType, data)`
+
+Parameters:
+* element - the DOM element that has been [enabled](enabled-element) (DOM node)
+* toolType - a unique string identifying this tool data.  This needs to be unique to avoid conflicts with other tools so consider using a GUID, project name or other strings as part of the toolType.
+* data - a javascript object to add to the tool data context for this [enabled](enabled-element)
+
+Returns: nothing
+
+***
+
+The _getToolState_ api call is used to get tool specific data for the tool data context associated with an [enabled element](enabled-element)
+
+`function getToolState(element, toolType)`
+
+Parameters:
+* element - the DOM element that has been [enabled](enabled-element) (DOM node)
+* toolType - a unique string identifying this tool data.  This needs to be unique to avoid conflicts with other tools so consider using a GUID, project name or other strings as part of the toolType.
+
+Returns: a javascript object added previously via the _addToolState_ API  for this [enabled](enabled-element)
+
+Tools often need to manage data at different scopes - specifically _ImageId specific_, _stack specific_,  _enabled element specific_ and _global_.  A few examples:
 
 1. A length measurement tool could store state in the _ImageId specific_ scope if the measurement only applied to a single [ImageId](ImageIds).  In this case, the length measurement would only appear when its corresponding [ImageId](ImageIds) is visible.  It would not be visible if the user displayed a different [ImageId](ImageIds) in the [enabled element](enabled-element). 
 2. A ROI measurement could store state in the _stack specific_ scope if the measurement applied to an [image stack](Image-Stacks).  In this case, the ROI would continue to be visible as the user changed to different [ImageIds](ImageIds) within the stack.
