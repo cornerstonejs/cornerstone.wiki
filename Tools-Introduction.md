@@ -26,6 +26,6 @@ The variety of interaction paradigms pose a challenge to cornerstone's goal of e
 1. A developer building a standard desktop web based application may be fine with the interaction paradigm of cornerstones tools and use them as they are
 2. A developer building a desktop web based application for a specialized use case may use some of cornerstones tools but also add in their own custom ones deliver functionality similar to a cornerstone tool but in a different way.
 3. A developer building a tablet based application may use some the measurement management capabilities of the tool library only and none of the actual tools
-4. A developer building a [Kinnect](http://en.wikipedia.org/wiki/Kinect) based application may use cornerstone to display images only and not use any of the tools library.
+4. A developer building a [Kinnect](http://en.wikipedia.org/wiki/Kinect) based application may use cornerstone to display images only and not use any of the tools library.  In this case, they would not include any of the cornerstone tools library at all (as it is packaged in a separate file)
 
 
