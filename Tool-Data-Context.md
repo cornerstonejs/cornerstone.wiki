@@ -11,9 +11,56 @@ This is one area of tool implementation that can increase the complexity of the 
 
 In cornerstone, tool data scope is managed through what is called a tool state manager.  Each enabled element has a tool state manager associated with it.  By default, enabled elements shared a global tool state manager that stores tool data with _ImageId specific_ scope.  If a different scope is desired, a developer may create a new tool state manager that complies with the expected interface of a tool state manager and register it with the desired enabled elements.
 
-**TODO: document tool state manager API here**
-
 NOTE: The scroll tool currently includes experimental support for stack specific storage of the length measurement tool.  This might be removed though to keep things simple unless there is a generic tool that we want to include where stack specific storage is really important.
+
+***
+
+The get function is called by a tool to get tool data for a specific element and tool type.
+
+`function get(element, toolType);`
+
+Parameters:
+* element - the DOM element to [enable](enabled-element)
+* toolType - a unique string identifying this tool data.  This needs to be unique to avoid conflicts with other tools so consider using a GUID, project name or other strings as part of the toolType.
+
+Returns: A javascript object containing the tool data or undefined if there is no associated tool data
+
+***
+
+The set function is called by a tool to set tool data for a specific element and tool type.
+
+`function set(element, toolType, data);`
+
+Parameters:
+* element - the DOM element to [enable](enabled-element)
+* toolType - a unique string identifying this tool data.  This needs to be unique to avoid conflicts with other tools so consider using a GUID, project name or other strings as part of the toolType.
+* data - a javascript object containing the tool data
+
+Returns: nothing
+
+***
+
+The setElementToolStateManager function is called to set the toolStateManager for a given enabled element
+
+`function setElementToolStateManager(element, toolStateManager)`
+
+Parameters:
+* element - the DOM element to [enable](enabled-element)
+* toolStateManager - the new toolStateManager
+
+Returns: nothing
+
+***
+
+The getElementToolStateManager function is called to get the current toolStateManager for a given enabled element
+
+`function getElementToolStateManager(element)`
+
+Parameters:
+* element - the DOM element to [enable](enabled-element)
+
+Returns: the toolStateManager associated with the element
+
 
 ***
 
