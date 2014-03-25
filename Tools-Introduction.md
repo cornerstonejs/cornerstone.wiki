@@ -5,7 +5,7 @@ In cornerstone, a tool is what makes an image interactive.  A tool has the follo
 3. May draw geometry on the image (e.g. the line in a length measurement)
 4. May draw text on the image (e.g. the length in mm of the length measurement)
 
-Due the wide variety of types of images, user preferences, input mechanisms and functionality, there is a wide variety of interaction paradigms used in different medical imaging applications.  Here are some examples to illustrate this:
+Due the variety of image types, user preferences, input mechanisms and functionality, a number of different interaction paradigms are necessary in medical imaging applications.  Here are some examples to illustrate this:
 
 ### Desktop application to view projection radiographs
 A desktop application used to only view projection radiographs (e.g. CR or DR) could be designed around using a mouse with a mouse wheel.  The functionality exposed would include adjusting ww/wc, zooming, panning and length measurements.  The mouse wheel would be used to zoom the image. The UI would present a button for the other tools allowing the user to select which one to use the left mouse button for.  For example, the user could press the "WW/WC" button and the adjust the ww/wc but left click dragging.  After this, they could select the "Length" button and left click drag to create a length measurement.
