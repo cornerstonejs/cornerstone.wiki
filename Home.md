@@ -12,7 +12,7 @@
 
 ## Tools
 * [Tools Introduction](Tools-Introduction)
-* [Cornerstone Tools Interaction Paradigm](Tools-Interaction-Paradigm)
+* [Tool States](Tool-States)
 * [Drawing geometry with tools](Drawing-Geometry-With-Tools)
 * [Drawing text with tools](Drawing-Text-With-Tools)
 * [State management](Tool-State-Management)
