@@ -1,4 +1,4 @@
-Tools often need to work with data at different scopes.  Here are some examples:
+Tools often need to manage data at different scopes.  Here are some examples:
 
 1. A length measurement tool could store state in the _ImageId specific_ scope if the measurement only applied to a single [ImageId](ImageIds).  In this case, the length measurement would only appear when its corresponding [ImageId](ImageIds) is visible.  It would not be visible if the user displayed a different [ImageId](ImageIds) in the [enabled element](enabled-element).  This is the most common scope used by tools. 
 2. A ROI measurement could store state in the _stack specific_ scope if the measurement applied to an [image stack](Image-Stacks).  In this case, the ROI would continue to be visible as the user changed to different [ImageIds](ImageIds) within the stack. 
