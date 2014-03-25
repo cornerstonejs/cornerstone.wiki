@@ -16,7 +16,6 @@
 * [Drawing geometry with tools](Drawing-Geometry-With-Tools)
 * [Drawing text with tools](Drawing-Text-With-Tools)
 * [Data Management](Tool-Data-Management)
-
 * [Tools Design goals and status](Tools-Design-Goals-and-Status)
 
 ## API Reference
