@@ -15,8 +15,10 @@
 * [Tool States](Tool-States)
 * [Drawing geometry with tools](Drawing-Geometry-With-Tools)
 * [Drawing text with tools](Drawing-Text-With-Tools)
-* [State management](Tool-State-Management)
+* [Data Management](Tool-State-Management)
+
 * [Tools Design goals and status](Tools-Design-Goals-and-Status)
+
 ## API Reference
 _Events_
 * [CornerstoneImageRendered Event](CornerstoneImageRendered-Event)
