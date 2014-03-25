@@ -10,7 +10,7 @@ Developers are responsible for transition tool states based on the needs of thei
 `function enable(element);`
 
 Parameters:
-* element - the DOM node for an [enabled element](enabled-element) to enable the tool on
+* element - the DOM node for an [enabled element](enabled-element) to transition the tool into the _enabled_ state.
 
 Returns: nothing
 
@@ -19,7 +19,7 @@ Returns: nothing
 `function disable(element);`
 
 Parameters:
-* element - the DOM node for an [enabled element](enabled-element) to disable the tool on
+* element - the DOM node for an [enabled element](enabled-element) to transition the tool into the _disabled_ state.
 
 Returns: nothing
 
@@ -28,9 +28,9 @@ Returns: nothing
 `function activate(element, whichMouseButton);`
 
 Parameters:
-* element - the DOM node for an [enabled element](enabled-element) to activate the tool on
+* element - the DOM node for an [enabled element](enabled-element) to transition the tool into the _activate_ state
 * whichMouseButton - the mouse button to activate the tool with:
-  * 0 = Mouse wheel
+  * 0 = mouse wheel
   * 1 = left mouse button
   * 2 = middle mouse button
   * 3 = right mouse button
@@ -42,6 +42,14 @@ Returns: nothing
 `function deactivate(element);`
 
 Parameters:
-* element - the DOM node for an [enabled element](enabled-element) to deactivate the tool on
+* element - the DOM node for an [enabled element](enabled-element) to transition the tool into the _inactive_ state
 
 Returns: nothing
+
+***
+
+TODO:
+-----
+
+1. Add support for touch gestures
+2. Figure out how to support different input mechanisms while in the inactive state (currently hard coded to use the left mouse button)
