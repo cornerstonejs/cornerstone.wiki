@@ -6,8 +6,10 @@ The image object describes the image that is to be rendered.
 * intercept - the rescale intercept used to convert stored pixel values to modality values or 0 if not specified 
 * windowCenter - the default windowCenter to apply to the image
 * windowWidth - the default windowWidth to apply to the image
-* rows - the number of rows in the image (height)
-* columns - the number of columns in the image (width)
+* rows - number of rows in the image.  This is the same as height but duplicated for convenience
+* columns - number of columns in the image.  This is the same as width but duplicated for convenience
+* height - the height of the mage.  This is the same as rows but duplicated for convenience
+* width - the width of the image.  This is the same as columns but duplicated for convenience
 * color - true if pixel data is RGB, false if grayscale
 * columnPixelSpacing - pixel width in mm or undefined if not known
 * rowPixelSpacing - pixel height in mm or undefined if not known
