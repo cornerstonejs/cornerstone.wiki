@@ -1,4 +1,4 @@
-Tools often have data associated with them.  For example, a length measurement tool might need to keep track of the starting and ending (pixel coordinates)[Pixel-Coordinate-System] of the length measurement and which [ImageId](ImageIds) it is associated with.  The cornerstone tools library addresses this by providing the following API functions for the tool to call to access the tool specific data for the enabled image the tool is handling an event for:
+Tools often have data associated with them.  For example, a length measurement tool might need to keep track of the starting and ending (pixel coordinates)[Pixel-Coordinate-System] of the length measurement and which [ImageId](ImageIds) it is associated with.  The cornerstone tools library addresses this by providing the following API functions to work with tool specific data:
 
 ***
 
@@ -25,6 +25,15 @@ Parameters:
 
 Returns: a javascript object added previously via the _addToolState_ API  for this [enabled](enabled-element)
 
+***
+
+Note that the above API's can also be called by modules that are responsible for tool data persistence.  For example, a module that is restoring a DICOM GSPS object may call _addToolState_ to add the geometry objects in the DICOM GSPS object so the associated tools can display them.  Likewise, a module that is responsible for saving tool data to a DICOM Structure Report would call _getToolState_ to access the underlying tool data.  TODO: these apis depend on the enabled element which is probably not the right thing for persistence modules to work with.
+
+Tool Data Context
+
+Tools usually manage data separately for each [ImageId](ImageIds).  In some cases, a tool may need to manage data for multiple [ImageId](ImageIds).  
+
+
 Tools often need to manage data at different scopes - specifically _ImageId specific_, _stack specific_,  _enabled element specific_ and _global_.  A few examples:
 
 1. A length measurement tool could store state in the _ImageId specific_ scope if the measurement only applied to a single [ImageId](ImageIds).  In this case, the length measurement would only appear when its corresponding [ImageId](ImageIds) is visible.  It would not be visible if the user displayed a different [ImageId](ImageIds) in the [enabled element](enabled-element). 
@@ -38,24 +47,6 @@ NOTE: There may also be a difference between the state used during creation of a
 
 Additionally, tools need a way to save and restore state to support persistent storage.  For example, it is envisioned that there will be modules capable of parsing formats such as DICOM GSPS, DICOM SR, AIM or proprietary and restoring tool state to display the annotations and measurements stored in those formats.  Likewise, it should be possible to save tool state into these formats.
 
-### DICOM GSPS Restore and Save Workflow
-
-A very simple DICOM Study Viewer displaying a CT Study with 1 series of 10 CT images and one GSPS instance.  The GSPS has information about drawing a rectangle on image #2.
-
-1. User is at study worklist and clicks a study view
-2. Viewer obtains list of seriesUids and instanceUids with SopClassUid for the selected studyUid
-3. Viewer finds one GSPS instance (based on SopClassUid) and fetches it from the server
-4. Viewer parses the GSPS instance and sees a rectangle for image #2.  It creates a javascript object from the GSPS instance that contains the information needed by the rectangle tool.
-5. Viewer determines that a single CT series exists and creates a single enabled image to display it.
-6. Viewer calls enable on the newly created element showing image #1.  cornerstone fetches and displays image #1
-7. Viewer calls TBD api call to add the image #2 rectangle to the tool state context
-8. User scrolls the stack to image #2, cornerstone emits the CornerstoneImageUpdated event
-9. The rectangle tool CornerstoneImageUpdated event handler function is called and it looks in the tool state for any data related to this new imageId.  It finds the rectangle object created in step 4 and set in step 7 and renders it on the screen
-10. User uses the left mouse button to move the rectangle to a new location.
-11. User scrolls the stack to image #3, cornerstone emits the CornerstoneImageUpdated event
-12. The rectangle tool CornerstoneImageUpdated event handler function is called and it looks in the tool state for any data related to this new imageId.  It doesn't find anything so nothing is rendered
-13. User clicks "Save" button to save the annotations associated with this study
-14. Viewer gets the tool state context and iterates over it looking for rectangle objects.  It finds the rectangle on image #2 (that was moved by the user in step #10), creates a new GSPS object and saves it to the server
 
 ### Issues
 
