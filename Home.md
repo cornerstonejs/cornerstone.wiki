@@ -13,10 +13,10 @@
 ## Tools
 * [Tools Introduction](Tools-Introduction)
 * [Tool States](Tool-States)
-* [Tool Data Context](Tool-Data-Context)
 * [Drawing Geometry With Tools](Drawing-Geometry-With-Tools)
 * [Drawing Text With Tools](Drawing-Text-With-Tools)
 * [Data Management](Tool-Data-Management)
+* [Tool Data Context](Tool-Data-Context)
 * [Tools Design goals and status](Tools-Design-Goals-and-Status)
 * [DICOM GSPS Save/Restore Workflow Example](DICOM-GSPS-Save/Restore Workflow)
 
