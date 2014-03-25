@@ -9,7 +9,12 @@ There are use cases where a tool needs support both _ImageId specific_ or _stack
 
 Tool data scope is managed through what is called a tool state manager.  A tool state manager is associated with each enabled manager and by default uses a global tool state manager that stores tool data at _ImageId specific_ scope.  If a different scope is desired, a developer may create a new tool state manager that complies with the expected interface and register it with specific enabled elements.
 
-TODO: document tool state manager API here
+**TODO: document tool state manager API here**
+
+
+***
+
+The following are some notes and thoughts that impacted the design described above.  It is here for reference purposes only and has not been updated to what we are currently doing.
 
 NOTE: There may also be a difference between the state used during creation of a tool and persistence of that tool.  For example, a stack specific tool could be created but when saved, saves it as image specific using the currently visible imageId.  One could also envision a viewer requiring that the user explicitly "save" the tool on a given slice at which time it captures the ImageId for persistence.  While cornerstone should support these kind of scenarios, the tools layer does not actually do any persistence so this concern is "pushed up" to a higher layer.
 
