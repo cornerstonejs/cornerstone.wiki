@@ -5,6 +5,9 @@ Cornerstone tools are in one of the following states for each [enabled element](
 * Active - In this state the tool will actively respond to user input.  For example, a length measurement tool in this state would create a new length measurement in response to a left click drag with the mouse.  Typically a single tool will be active for a given input mechanism (e.g. left mouse click, touch pan gesture, keypress of the spacebar on the keyboard.  
 * Inactive - In this state the tool will passively respond to user input.  For example, moving the mouse over a length measurement handle will update the image to highlight the handle.  The user could move the position of the handle by left click dragging but left clicking outside of the handle would not create a new measurement tool.
 
+[https://rawgithub.com/chafey/cornerstone/master/example/tools/length/index.html](Click here for to see an example of changing the tool state for the cornerstone length tool)
+
+
 Developers are responsible for transitioning the tool state of cornerstone tools based on the needs of their application.  Each tool exposes an object that includes the following functions:
 
 ***
