@@ -11,8 +11,8 @@ The image object describes the image that is to be rendered.
 * height - the height of the mage.  This is the same as rows but duplicated for convenience
 * width - the width of the image.  This is the same as columns but duplicated for convenience
 * color - true if pixel data is RGB, false if grayscale
-* columnPixelSpacing - pixel width in mm or undefined if not known
-* rowPixelSpacing - pixel height in mm or undefined if not known
+* columnPixelSpacing - horizontal distance between the middle of each pixel (or width of each pixel) in mm or undefined if not known
+* rowPixelSpacing - vertical distance between the middle of each pixel (or heigh of each pixel) in mm or undefined if not known
 
 NOTE: It would be nice to remove some of DICOM's complexity here if we can - for example, make all pixel data unsigned, MONOCHROME2 and set pixelPadding to the minimum pixel value (or lower).  This could all be applied on by the ImageLoader plugin to make cornerstone simpler and faster.  If we don't go this route, the following attributes could be added to expose this complexity
 
