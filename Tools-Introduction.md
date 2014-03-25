@@ -13,7 +13,7 @@ A desktop application used to only view projection radiographs (e.g. CR or DR) c
 
 **Tablet application to view projection radiographs**
 
-A tablet application used to only view projection radiographs (e.g. CR or DR) could be designed around using touch gestures.  The functionality exposed would include adjusting ww/wc, zooming, panning and length measurements.  The pinch gesture would be mapped to zooming. The UI would present a button for the other tools allowing the user to select which tool to respond to touch dragging events.  For example, the user could press the "WW/WC" button and the adjust the ww/wc by using the touch drag gesture.  After this, they could select the "Length" button and then use the touch drag gesture to draw a length measurement.
+A tablet application used to only view projection radiographs (e.g. CR or DR) could be designed around using [multi-touch gestures](http://en.wikipedia.org/wiki/Multi-touch_gestures).  The functionality exposed would include adjusting ww/wc, zooming, panning and length measurements.  The [pinch gesture](http://en.wikipedia.org/wiki/Pinch_to_zoom#Multi-touch_gestures) would be mapped to zooming. The UI would present a button for the other tools allowing the user to select which tool to respond to [pan gesture]([pinch gesture](http://en.wikipedia.org/wiki/Pinch_to_zoom#Multi-touch_gestures).  For example, the user could press the "WW/WC" button and the adjust the ww/wc by using the drag gesture.  After this, they could select the "Length" button and then use the drag gesture to draw a length measurement.
 
 **Desktop and tablet application to view CT series**
 
