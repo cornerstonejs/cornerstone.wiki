@@ -11,6 +11,7 @@ Tool data scope is managed through what is called a tool state manager.  A tool 
 
 **TODO: document tool state manager API here**
 
+NOTE: The scroll tool currently includes experimental support for stack specific storage of the length measurement tool.  This might be removed though to keep things simple unless there is a generic tool that we want to include where stack specific storage is really important.
 
 ***
 
