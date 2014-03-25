@@ -12,6 +12,7 @@
 
 ## Tools
 * [Tools Design goals and status](Tools-Design-Goals-and-Status)
+* [Tools Introduction](Tools-Introduction)
 * [Drawing geometry with tools](Drawing-Geometry-With-Tools)
 * [Drawing text with tools](Drawing-Text-With-Tools)
 * [State management](Tool-State-Management)
