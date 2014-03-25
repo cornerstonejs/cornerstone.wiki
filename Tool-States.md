@@ -51,6 +51,8 @@ Parameters:
 
 Returns: nothing
 
+NOTE: deactivate isn't the best name for changing to the passive state but pacify doesn't seem quite right either.  Inactive doesn't seem quite right as a state name either though, need to find a good name here.
+
 ***
 
 TODO:
