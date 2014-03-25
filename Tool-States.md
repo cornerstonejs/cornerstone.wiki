@@ -28,7 +28,7 @@ Returns: nothing
 `function activate(element, whichMouseButton);`
 
 Parameters:
-* element - the DOM node for an [enabled element](enabled-element) to disable the tool on
+* element - the DOM node for an [enabled element](enabled-element) to activate the tool on
 * whichMouseButton - the mouse button to activate the tool with:
   * 0 = Mouse wheel
   * 1 = left mouse button
@@ -42,6 +42,6 @@ Returns: nothing
 `function deactivate(element);`
 
 Parameters:
-* element - the DOM node for an [enabled element](enabled-element) to disable the tool on
+* element - the DOM node for an [enabled element](enabled-element) to deactivate the tool on
 
 Returns: nothing
