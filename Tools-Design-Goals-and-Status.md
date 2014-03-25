@@ -12,14 +12,15 @@ Design goals for tools:
 * Tools should be able to specify whether or not they store data per image or per image stack.  A measurement tool that is per image would not show up if the image was changed to another.  A tool that is per stack would show up even if the underlying imageId was changed (as long as it is part of the same stack)
 * It should be straightforward to save and restore tool state in different formats.  It is anticipated that such mechanism will be used to read and write to standard formats such as DICOM GSPS, DICOM SR and AIM
 
-Some issues with the current implementation:
-* The tools are currently using jquery mainly for mouse event handling.  We may want to capture the events ourself and drop jquery to minimize dependencies.
-* Currently just have an enable and disable.  Disable completely removes the tool - we should have another function to keep the drawn tools around but unhook the mouse button so new ones are not created
+Some issues with the current design:
 * We should make the tools configurable to support a few different interaction paradigms
   * Whether rolling the mouse wheel forward zooms you in or out
   * Whether moving up zooms you in or zooms you out
   * Mapping of horizontal/vertical movements to window width/window center
   * Mouse wheel up to scroll/cine forward or back
-* No plumbing for persistent tools.  You should be able to have more than one length measurement on the screen at the same time (and be able to delete or move them)
-* No plumbing for image specific tools.  If you scroll to the next image, the measurement stays on the screen.  This is desired in some cases, but not all.
+* Tool Data Management not ideal for modules that deal with persistence. 
+
+Some issues with the current implementation:
+* The tools are currently using jquery mainly for mouse event handling.  We may want to capture the events ourself and drop jquery to minimize dependencies.
+* Currently just have an enable and disable.  Disable completely removes the tool - we should have another function to keep the drawn tools around but unhook the mouse button so new ones are not created.  NOTE - the length measurement tool conforms to the API established for [Tool States](Tool-States)
 * No support for touch devices.  The same code logic should be sharable between mouse and touch based interactions
