@@ -1,4 +1,4 @@
-An ImageLoader is a Javascript plugin that is responsible for taking an [ImageId](ImageIds) for an image and returning the corresponding pixel data for that image to cornerstone.  Since loading images usually requires a call to a server, the API for image loading needs to be asynchronous.  The trend in Javascript for handling asynchronous operations is via the [Promises/A+ Specification](http://promises-aplus.github.io/promises-spec/) which is implemented by a number of libraries.  See this [page](http://www.html5rocks.com/en/tutorials/es6/promises/) for some information regarding Promises/A+ libraries.  Cornerstone will therefore assume that image loaders return a Promise which cornerstone will use to receive the pixel data asynchronously or an error if one occurs.  Cornerstone does not require any particular library be used for promises and it should work with anyone that is compliant with the standard (as well as jQuery which isn't 100% compliant).  Here is an example of an image loader that fetches pixel data using XMLHttpRequest and uses jQuery to return a promise to cornerstone:
+An ImageLoader is a Javascript plugin that is responsible for taking an [ImageId](ImageIds) for an image and returning the corresponding pixel data for that image to cornerstone.  Since loading images usually requires a call to a server, the API for image loading needs to be asynchronous.  The trend in Javascript for handling asynchronous operations is via the [Promises/A+ Specification](http://promises-aplus.github.io/promises-spec/) which is implemented by a number of libraries.  See this [page](http://www.html5rocks.com/en/tutorials/es6/promises/) for some information regarding Promises/A+ libraries.  Cornerstone will therefore assume that image loaders return a promise which cornerstone will use to receive the pixel data asynchronously or an error if one occurs.  Cornerstone does not require any particular promise library and it should work with any library that is compliant with the [Promises/A+ Specification](http://promises-aplus.github.io/promises-spec/) (as well as jQuery which isn't 100% compliant).  Here is an example of an image loader that fetches pixel data using XMLHttpRequest and uses jQuery to return a promise to cornerstone:
 
 
 ```
@@ -15,14 +15,15 @@ An ImageLoader is a Javascript plugin that is responsible for taking an [ImageId
             {
                 if (oReq.status == 200) {
                     // request succeeded, create an image object and resolve the deferred
+                    // Code to parse the response and return an image object omitted.....
                     var image = createImageObject(oReq.response);
                     // return the image object by resolving the deferred
                     deferred.resolve(image);
                 }
                 else {
-                    // an error occured, return an object describing the error by rejecting
+                    // an error occurred, return an object describing the error by rejecting
                     // the deferred
-                    deferred.reject({error: oReq.statusText);
+                    deferred.reject({error: oReq.statusText});
                 }
             }
         };
@@ -34,9 +35,12 @@ An ImageLoader is a Javascript plugin that is responsible for taking an [ImageId
     }
 ```
 
+An Image Loader is responsible for return an [Image object](Image) corresponding with the [ImageId](ImageIds) cornerstone passes to its loadImage function when it resolves the promise.  An image loader registers itself for a given URL scheme using the `registerImageLoader()` API:
 
-
-
+```
+    // register the url scheme 'myCustomLoader' with our loadImage function
+    cornerstone.registerImageLoader('myCustomLoader', loadImage);
+````
 
 General flow:
 * ImageLoaders register themselves with cornerstone to load specific [ImageId](ImageIds) URL schemes
