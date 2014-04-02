@@ -1,12 +1,47 @@
-An ImageLoader is a javascript plugin that is responsible for taking an [ImageId](ImageIds) for an image and returning the corresponding pixel data for that image to cornerstone.
+An ImageLoader is a Javascript plugin that is responsible for taking an [ImageId](ImageIds) for an image and returning the corresponding pixel data for that image to cornerstone.  Since loading images usually requires a call to a server, the API for image loading needs to be asynchronous.  The trend in Javascript for handling asynchronous operations is via the [Promises/A+ Specification](http://promises-aplus.github.io/promises-spec/) which is implemented by a number of libraries.  See this [page](http://www.html5rocks.com/en/tutorials/es6/promises/) for some information regarding Promises/A+ libraries.  Cornerstone will therefore assume that image loaders return a Promise which cornerstone will use to receive the pixel data asynchronously or an error if one occurs.  Cornerstone does not require any particular library be used for promises and it should work with anyone that is compliant with the standard (as well as jQuery which isn't 100% compliant).  Here is an example of an image loader that fetches pixel data using XMLHttpRequest and uses jQuery to return a promise to cornerstone:
 
-TODO: Finish the ImageLoader design and document it here
+
+```
+    function loadImage(imageId) {
+        // create a deferred object
+        var deferred = $.Deferred();
+
+        // Make the request for the DICOM data
+        var oReq = new XMLHttpRequest();
+        oReq.open("get", imageId, true);
+        oReq.responseType = "arraybuffer";
+        oReq.onreadystatechange = function(oEvent) {
+            if (oReq.readyState === 4)
+            {
+                if (oReq.status == 200) {
+                    // request succeeded, create an image object and resolve the deferred
+                    var image = createImageObject(oReq.response);
+                    // return the image object by resolving the deferred
+                    deferred.resolve(image);
+                }
+                else {
+                    // an error occured, return an object describing the error by rejecting
+                    // the deferred
+                    deferred.reject({error: oReq.statusText);
+                }
+            }
+        };
+        oReq.send();
+
+        // return the pending deferred object to cornerstone so it can setup callbacks to be 
+        // invoked asynchronously for the success/resolve and failure/reject scenarios.
+        return deferred;
+    }
+```
+
+
+
+
 
 General flow:
 * ImageLoaders register themselves with cornerstone to load specific [ImageId](ImageIds) URL schemes
 * When cornerstone needs to load the pixel data for an [ImageId](ImageIds), it will look up the ImageLoader registered with the URL scheme in the ImageId and call the ImageLoader with the [ImageId](ImageIds)
 * The ImageLoader will return a deferred which it will resolve once the pixel data has been fetched.  When resolved, it will return an [Image Object](Image) to cornerstone.
 
-The live examples use an ImageLoader plugin to server up images for these examples without requiring a server at all.  In this case, the images are base64 encoded and stored in the ImageLoader plugin itself.  The plugin simply converts the base64 pixel data into an array of pixels.
+The live examples use an ImageLoader plugin to serve up images for these examples without requiring a server at all.  In this case, the images are base64 encoded and stored in the ImageLoader plugin itself.  The plugin simply converts the base64 pixel data into an array of pixels.
 
-NOTE: It is anticipated that a WADO ImageLoader plugin will be created to allow cornerstone to talk directly to a WADO server.  
