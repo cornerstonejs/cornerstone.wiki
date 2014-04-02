@@ -49,3 +49,4 @@ General flow:
 
 The live examples use an ImageLoader plugin to serve up images for these examples without requiring a server at all.  In this case, the images are base64 encoded and stored in the ImageLoader plugin itself.  The plugin simply converts the base64 pixel data into an array of pixels.
 
+TODO: Think through error handling a but more, it may make sense to have different error states.
