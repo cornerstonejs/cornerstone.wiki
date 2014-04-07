@@ -1,7 +1,7 @@
 In cornerstone, an _enabled element_ is an HTML DOM node (typically a DIV) which cornerstone displays an interactive medical image inside of.  To display an image, a web developer needs to do the following:
 
 1. Reference the cornerstore javascript file in the web page
-2. Reference the cornerstone image loader that you will be using the web page
+2. Reference the [image loader](https://github.com/chafey/cornerstone/wiki/ImageLoader) that you will be using the web page
 3. Add an element to the DOM that he wishes to display interactive medical images in
 4. Use CSS to position the element on the page along with the desired width and height
 5. Instruct cornerstone to display an interactive image in the element for an [ImageId](ImageIds).  This can be done with javascript via the [enable api call](enable-api) or via [markup embedded in the HTML](markup)
