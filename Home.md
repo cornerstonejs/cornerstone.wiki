@@ -11,14 +11,8 @@
 * [Image Stacks](Image-Stacks)
 
 ## Tools
-* [Tools Introduction](Tools-Introduction)
-* [Tool States](Tool-States)
-* [Drawing Geometry With Tools](Drawing-Geometry-With-Tools)
-* [Drawing Text With Tools](Drawing-Text-With-Tools)
-* [Data Management](Tool-Data-Management)
-* [Tool Data Context](Tool-Data-Context)
-* [Tools Design goals and status](Tools-Design-Goals-and-Status)
-* [DICOM GSPS Save/Restore Workflow Example](DICOM-GSPS-Save/Restore Workflow)
+
+Documentation for tools has moved to [cornerstoneTools wiki](https://github.com/chafey/cornerstoneTools/wiki)
 
 ## API Reference
 _Events_
