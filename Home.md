@@ -8,7 +8,6 @@
 * [Image Object](image)
 * [Viewport](viewport)
 * [Pixel Coordinate System](pixel-coordinate-system)
-* [Image Stacks](Image-Stacks)
 
 ## Tools
 
