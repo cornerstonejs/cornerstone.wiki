@@ -5,4 +5,3 @@ Event Properties:
 * image - the [image object](image) for this image
 * element - the DOM element that is [enabled](enabled-element) for this image
 
-TODO: I am not sure we need this since CornerstoneImageRendered provides the same information.  I forget why I added this but it seemed important at the time...
