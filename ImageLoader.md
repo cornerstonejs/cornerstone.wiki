@@ -45,10 +45,9 @@ An Image Loader is responsible for return an [Image object](Image) corresponding
 General flow:
 * ImageLoaders register themselves with cornerstone to load specific [ImageId](ImageIds) URL schemes
 * When cornerstone needs to load the pixel data for an [ImageId](ImageIds), it will look up the ImageLoader registered with the URL scheme in the ImageId and call the ImageLoader with the [ImageId](ImageIds)
-* The ImageLoader will return a deferred which it will resolve once the pixel data has been fetched.  When resolved, it will return an [Image Object](Image) to cornerstone.
+* The ImageLoader will return a promise which it will resolve with the corresponding [Image Object](Image) once it has obtained the pixel data.  Obtaining the pixel data may may require a call to a remote server using XMLHTTPRequest, decompression of the pixel data (e.g. jpeg 2000) and conversion of the pixel data into the format that cornerstone understands (e.g. RGB vs YBR).
 
-The live examples use an ImageLoader plugin to serve up images for these examples without requiring a server at all.  In this case, the images are base64 encoded and stored in the ImageLoader plugin itself.  The plugin simply converts the base64 pixel data into an array of pixels.
+While pixel data is usually obtained from a server, that doesn't always have to be the case.  The live examples actually use an ImageLoader plugin to serve up images without requiring a server at all.  In this case, the images are base64 encoded and stored in the ImageLoader plugin itself.  The plugin simply converts the base64 pixel data into an array of pixels.  Alternatively, one could write an image loader that generates derived images on the client side.  For example, you could implement MPR functionality this way.
 
-Consider using the [cornerstone WADO Image Loader](https://github.com/chafey/cornerstoneWADOImageLoader).
+Consider using the [cornerstone WADO Image Loader](https://github.com/chafey/cornerstoneWADOImageLoader) or the [cornerstone Web Image Loader](https://github.com/chafey/cornerstoneWebImageLoader).  A WADO-RS image loader is expected in the near future as well.
 
-TODO: Think through error handling a but more, it may make sense to have different error states.
