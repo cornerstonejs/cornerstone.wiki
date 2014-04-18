@@ -44,7 +44,7 @@ An Image Loader is responsible for return an [Image object](Image) corresponding
 
 General flow:
 * ImageLoaders register themselves with cornerstone to load specific [ImageId](ImageIds) URL schemes
-* When cornerstone needs to load the pixel data for an [ImageId](ImageIds), it will look up the ImageLoader registered with the URL scheme in the ImageId and call the ImageLoader with the [ImageId](ImageIds)
+* The application requests to load an image using the loadImage() api.  Cornerstone delegates the request to load the image to the ImageLoader registered with the url scheme of the imageId passed to loadImage().
 * The ImageLoader will return a promise which it will resolve with the corresponding [Image Object](Image) once it has obtained the pixel data.  Obtaining the pixel data may may require a call to a remote server using XMLHTTPRequest, decompression of the pixel data (e.g. jpeg 2000) and conversion of the pixel data into the format that cornerstone understands (e.g. RGB vs YBR).
 
 While pixel data is usually obtained from a server, that doesn't always have to be the case.  The live examples actually use an ImageLoader plugin to serve up images without requiring a server at all.  In this case, the images are base64 encoded and stored in the ImageLoader plugin itself.  The plugin simply converts the base64 pixel data into an array of pixels.  Alternatively, one could write an image loader that generates derived images on the client side.  For example, you could implement MPR functionality this way.
