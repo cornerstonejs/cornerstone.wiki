@@ -50,7 +50,6 @@ _Element Data (Tools)_
 
 _Image Loader_ 
 * [registerImageLoader](registerImageLoader-api)
-* [registerUnknownImageLoader](registerUnknownImageLoader-api)
 
 _Internal APIs_
 * [getEnabledElement](getEnabledElement-api)
@@ -64,4 +63,5 @@ _Internal APIs_
 * [drawImage](drawImage-api)
 * [event](event-api)
 * [getDefaultViewport](getDefaultViewport-api)
+* [registerUnknownImageLoader](registerUnknownImageLoader-api)
 
