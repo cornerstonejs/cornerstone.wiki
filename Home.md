@@ -21,8 +21,6 @@ _Events_
 _Enable/Disable_
 * [enable](enable-api)
 * [disable](disable-api)
-* [getEnabledElement](getEnabledElement-api)
-* [addEnabledElement](addEnabledElement-api)
 
 _Viewport_
 * [setViewport](setViewport-api)
@@ -45,4 +43,7 @@ _Element Data (Tools)_
 * [getElementData](getElementData-api)
 * [removeElementData](removeElementData-api)
 
+_Internal APIs_
+* [getEnabledElement](getEnabledElement-api)
+* [addEnabledElement](addEnabledElement-api)
 
