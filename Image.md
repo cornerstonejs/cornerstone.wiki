@@ -10,6 +10,7 @@ The image object describes the image that is to be rendered.
 * getPixelData - a function that returns the underlying pixel data.  An array of integers for grayscale and an array of RGBA for color
 * getImageData - a function that returns a canvas imageData object for the image.  This is only needed for color images
 * getCanvas - a function that returns a canvas element with the image loaded into it.  This is only needed for color images.
+* getImage - a function that returns a JavaScript Image object with the image data.  This is optional and typically used for images encoded in standard web JPEG and PNG formats
 * rows - number of rows in the image.  This is the same as height but duplicated for convenience
 * columns - number of columns in the image.  This is the same as width but duplicated for convenience
 * height - the height of the mage.  This is the same as rows but duplicated for convenience
