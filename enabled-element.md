@@ -8,6 +8,7 @@ In cornerstone, an _enabled element_ is an HTML DOM node (typically a DIV) which
 6. Load an image using the [loadImage()](loadImage-api) api 
 7. Display the loaded image using the [displayImage()](displayImage-api) api
 
+See the (minimal example)[https://rawgit.com/chafey/cornerstone/master/example/jsminimal/index.html] for the minimum code required to use cornerstone
 Building on this, a web developer could optionally do the following:
 
 1. Specify [Viewport](viewport) parameters such as window width/window center, zoom and pan.  The viewport can be specified when calling the displayImage() api or at a later time by calling  [setViewport api call](setViewport-api)
