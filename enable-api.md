@@ -1,10 +1,8 @@
-The enable api call is used to instruct cornerstone to display an interactive medical image in a given DOM element.
+The enable api call is used to notify Cornerstone about a DOM element that is intended to be used to display images.  Cornerstone responds by setting up internal data structures to support future API calls.  After an element is enabled, the next API call for this element is to displayImage().
 
-`function enable(element, imageId, viewportOptions);`
+`function enable(element);`
 
 Parameters:
 * element - the DOM element to [enable](enabled-element)
-* imageId - the [ImageId](ImageIds) of the image to display
-* viewportOptions - an optional object which can specify the initial properties of the [Viewport](viewport)
 
 Returns: Nothing
