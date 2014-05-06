@@ -24,7 +24,7 @@ _Enable/Disable_
 
 _Loading Images and Cache Management_
 * [loadImage](loadImage-api)
-* [loadAndCacheImage](loadImage-api)
+* [loadAndCacheImage](loadAndCacheImage-api)
 * [setMaximumSizeBytes](setMaximumSizeBytes-api)
 * [getCacheInfo](getCacheInfo-api)
 * [purgeCache](purgeCache-api)
