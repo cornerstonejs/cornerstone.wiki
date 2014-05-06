@@ -8,12 +8,12 @@ In cornerstone, an _enabled element_ is an HTML DOM node (typically a DIV) which
 6. Load an image using the [loadImage()](loadImage-api) api 
 7. Display the loaded image using the [displayImage()](displayImage-api) api
 
-See the [minimal example](https://rawgit.com/chafey/cornerstone/master/example/jsminimal/index.html) for the minimum code required to use cornerstone
-Building on this, a web developer could optionally do the following:
+See the [minimal example](https://rawgit.com/chafey/cornerstone/master/example/jsminimal/index.html) for the minimum code required to use cornerstone.  Building on this, a web developer could optionally do the following:
 
 1. Specify [Viewport](viewport) parameters such as window width/window center, zoom and pan.  The viewport can be specified when calling the displayImage() api or at a later time by calling  [setViewport api call](setViewport-api)
 2. Listen for the [CornerstoneImageRendered event](CornerstoneImageRendered-Event)so it can draw on the image (e.g. annotations)
 3. Listen to the [CornerstoneViewportUpdated event](CornerstoneViewportUpdated-Event)event so it can be aware of changes to the images [Viewport](viewport) properties
 4. Implement a custom [ImageLoader](ImageLoader) that can retrieve images stored in a non standard container or via a non standard protocol
+5. Call [resize()](resize-api) to notify cornerstone when the DOM element's size changes
 
 You may also want to include the [Cornerstone Tools Library](https://github.com/chafey/cornerstoneTools) for ready to go tools such as ww/wc, pan, zoom and measurements.
