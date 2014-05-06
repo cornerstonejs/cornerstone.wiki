@@ -1,3 +1,5 @@
+This wiki is intended to be used as a reference for the concepts and API's in cornerstone.  If you are new to cornerstone, we recommend that you start by reviewing the concepts below and then looking at the various [examples](https://rawgit.com/chafey/cornerstone/master/example/index.html) to see how cornerstone is used.
+
 ## Concepts
 * [Enabled Elements](enabled-element)
 * [ImageIds](ImageIds)
