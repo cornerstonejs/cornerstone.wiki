@@ -48,6 +48,7 @@ _Image Loader_
 * [registerImageLoader](registerImageLoader-api)
 
 _Internal APIs_
+
 These API's are used internally by cornerstone and not intended to be called externally.  These API's may change at any time and will likely be hidden in the future.
 
 * [getEnabledElement](getEnabledElement-api)
