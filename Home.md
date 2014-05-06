@@ -1,5 +1,4 @@
-
-## Overview
+## Concepts
 * [Enabled Elements](enabled-element)
 * [ImageIds](ImageIds)
 * [ImageLoaders](ImageLoader)
@@ -7,10 +6,6 @@
 * [Viewport](viewport)
 * [Pixel Coordinate System](pixel-coordinate-system)
 * [Architecture](architecture)
-
-## Tools
-
-Documentation for tools has moved to [cornerstoneTools wiki](https://github.com/chafey/cornerstoneTools/wiki)
 
 ## API Reference
 _Events_
@@ -64,3 +59,6 @@ _Internal APIs_
 * [getDefaultViewport](getDefaultViewport-api)
 * [registerUnknownImageLoader](registerUnknownImageLoader-api)
 
+## Tools
+
+Documentation for tools has moved to [cornerstoneTools wiki](https://github.com/chafey/cornerstoneTools/wiki)
