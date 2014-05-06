@@ -36,7 +36,6 @@ _Viewport_
 * [fitToWindow](fitToWindow-api)
 * [updateImage](updateImage-api)
 * [resize](resize-api)
-* [getDefaultViewport](getDefaultViewport-api)
 
 Coordinates
 * [pageToPixel](pageToPixel-api)
@@ -64,4 +63,5 @@ _Internal APIs_
 * [generateLut](generateLut-api)
 * [drawImage](drawImage-api)
 * [event](event-api)
+* [getDefaultViewport](getDefaultViewport-api)
 
