@@ -52,4 +52,5 @@ _Element Data (Tools)_
 _Internal APIs_
 * [getEnabledElement](getEnabledElement-api)
 * [addEnabledElement](addEnabledElement-api)
-
+* [putImagePromise](putImagePromise-api)
+* [getImagePromise](getImagePromise-api)
