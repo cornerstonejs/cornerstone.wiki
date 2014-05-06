@@ -22,6 +22,13 @@ _Enable/Disable_
 * [enable](enable-api)
 * [disable](disable-api)
 
+_Loading Images and Cache Management_
+* [loadImage](loadImage-api)
+* [loadAndCacheImage](loadImage-api)
+* [setMaximumSizeBytes](setMaximumSizeBytes-api)
+* [getCacheInfo](getCacheInfo-api)
+* [purgeCache](purgeCache-api)
+
 _Viewport_
 * [setViewport](setViewport-api)
 * [getViewport](getViewport-api)
@@ -34,7 +41,6 @@ _Viewport_
 _Image Loader_ 
 * [registerImageLoader](registerImageLoader-api)
 * [registerUnknownImageLoader](registerUnknownImageLoader-api)
-* [loadImage](loadImage-api)
 
 Pixel Data
 * [getStoredPixels](getStoredPixels-api)
