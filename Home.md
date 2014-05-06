@@ -61,6 +61,3 @@ _Internal APIs_
 * [getDefaultViewport](getDefaultViewport-api)
 * [registerUnknownImageLoader](registerUnknownImageLoader-api)
 
-## Tools
-
-Documentation for tools has moved to [cornerstoneTools wiki](https://github.com/chafey/cornerstoneTools/wiki)
