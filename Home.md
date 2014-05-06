@@ -23,7 +23,6 @@ _Enable/Disable_
 * [removeEnabledElement](removeEnabledElement-api)
 * [getEnabledElement](getEnabledElement-api)
 * [addEnabledElement](addEnabledElement-api)
-* [enableAllElements](enableAllElements-api)
 
 _Viewport_
 * [setViewport](setViewport-api)
