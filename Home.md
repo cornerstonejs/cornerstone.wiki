@@ -16,7 +16,7 @@ Documentation for tools has moved to [cornerstoneTools wiki](https://github.com/
 ## API Reference
 _Events_
 * [CornerstoneImageRendered Event](CornerstoneImageRendered-Event)
-* [CornerstoneViewportUpdated Event](CornerstoneViewportUpdated-Event)
+* [CornerstoneNewImage Event](CornerstoneNewImage-Event)
 
 _Enable/Disable_
 * [enable](enable-api)
