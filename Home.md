@@ -30,11 +30,10 @@ _Loading Images and Cache Management_
 * [purgeCache](purgeCache-api)
 
 _Viewport_
+* [displayImage](displayImage-api)
 * [setViewport](setViewport-api)
 * [getViewport](getViewport-api)
 * [fitToWindow](fitToWindow-api)
-* [showImage](showImage-api)
-* [replaceImage](replaceImage-api)
 * [updateImage](updateImage-api)
 * [pageToImage](pageToImage-api)
 
