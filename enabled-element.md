@@ -5,8 +5,8 @@ In cornerstone, an _enabled element_ is an HTML DOM node (typically a DIV) which
 3. Add an element to the DOM that will be used to display the image inside of
 4. Use CSS to position the element on the page along with the desired width and height
 5. Call the [enable()](enable-api) api to prepare the element to display images
-6. Load an image using the [loadImage()(loadImage-api) api 
-7. Display the loaded image using the [displayImage()](displayImage) api
+6. Load an image using the [loadImage()](loadImage-api) api 
+7. Display the loaded image using the [displayImage()](displayImage-api) api
 
 Building on this, a web developer could optionally do the following:
 
