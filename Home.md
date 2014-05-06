@@ -20,7 +20,7 @@ _Events_
 
 _Enable/Disable_
 * [enable](enable-api)
-* [removeEnabledElement](removeEnabledElement-api)
+* [disable](disable-api)
 * [getEnabledElement](getEnabledElement-api)
 * [addEnabledElement](addEnabledElement-api)
 
