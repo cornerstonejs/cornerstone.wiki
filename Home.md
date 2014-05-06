@@ -35,7 +35,7 @@ _Viewport_
 * [getViewport](getViewport-api)
 * [fitToWindow](fitToWindow-api)
 * [updateImage](updateImage-api)
-* [pageToImage](pageToImage-api)
+* [pageToPixel](pageToPixel-api)
 
 _Image Loader_ 
 * [registerImageLoader](registerImageLoader-api)
