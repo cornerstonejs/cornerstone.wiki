@@ -1,4 +1,4 @@
-The _CornerstoneImageRendered_ event call is emitted every time the image is redrawn by cornerstone.  This event includes with it information that can be used to draw on the image using the HTML5 canvas context (e.g. geometry or text).
+The _CornerstoneImageRendered_ event call is emitted every time the image is redrawn by cornerstone.  This event includes with it information that can be used to draw on the image using the HTML5 canvas context (e.g. geometry or text).  You can also update HTML overlays with various viewport properties such as window width, window level and zoom.
 
 Event Properties:
 * canvasContext - the canvas context for this image.  Note that the context properties should be reset before drawing into them (see below)
