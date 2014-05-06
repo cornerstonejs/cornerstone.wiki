@@ -35,11 +35,12 @@ _Viewport_
 * [getViewport](getViewport-api)
 * [fitToWindow](fitToWindow-api)
 * [updateImage](updateImage-api)
-* [pageToPixel](pageToPixel-api)
+* [resize](resize-api)
+* [getDefaultViewport](getDefaultViewport-api)
 
-_Image Loader_ 
-* [registerImageLoader](registerImageLoader-api)
-* [registerUnknownImageLoader](registerUnknownImageLoader-api)
+Coordinates
+* [pageToPixel](pageToPixel-api)
+* [setToPixelCoordinateSystem](setToPixelCoordinateSystem-api)
 
 Pixel Data
 * [getStoredPixels](getStoredPixels-api)
@@ -48,8 +49,19 @@ _Element Data (Tools)_
 * [getElementData](getElementData-api)
 * [removeElementData](removeElementData-api)
 
+_Image Loader_ 
+* [registerImageLoader](registerImageLoader-api)
+* [registerUnknownImageLoader](registerUnknownImageLoader-api)
+
 _Internal APIs_
 * [getEnabledElement](getEnabledElement-api)
 * [addEnabledElement](addEnabledElement-api)
 * [putImagePromise](putImagePromise-api)
 * [getImagePromise](getImagePromise-api)
+* [storedPixelDataToCanvasImageData](storedPixelDataToCanvasImageData-api)
+* [storedColorPixelDataToCanvasImageData](storedColorPixelDataToCanvasImageData-api)
+* [ieVersion](ieVersion-api)
+* [generateLut](generateLut-api)
+* [drawImage](drawImage-api)
+* [event](event-api)
+
