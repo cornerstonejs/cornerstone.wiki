@@ -3,7 +3,7 @@ The resize api call is used to notify cornerstone that the size of the enabled e
 `function resize(element, fitToWindow);`
 
 Parameters:
-* element - the DOM element that is enabeld
+* element - the DOM element that is enabled
 * fitToWindow - optional parameter that if true will cause cornerstone to fit the window to the new size.  If not set, the viewport properties are not modified
 
 Returns: Nothing
