@@ -14,6 +14,8 @@ _Events_
 * [CornerstoneImageRendered Event](CornerstoneImageRendered-Event)
 * [CornerstoneNewImage Event](CornerstoneNewImage-Event)
 * [CornerstoneImageLoaded Event](CornerstoneImageLoaded-Event)
+* [CornerstoneImageLoadProgress Event](CornerstoneImageLoadProgress-Event)
+
 
 _Enable/Disable_
 * [enable](enable-api)
