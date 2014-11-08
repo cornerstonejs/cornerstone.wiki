@@ -13,7 +13,7 @@ This wiki is intended to be used as a reference for the concepts and API's in co
 _Events_
 * [CornerstoneImageRendered Event](CornerstoneImageRendered-Event)
 * [CornerstoneNewImage Event](CornerstoneNewImage-Event)
-* [cornerstoneImageLoaded Event](cornerstoneImageLoaded-Event)
+* [CornerstoneImageLoaded Event](CornerstoneImageLoaded-Event)
 
 _Enable/Disable_
 * [enable](enable-api)
