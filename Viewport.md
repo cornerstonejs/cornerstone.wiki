@@ -7,7 +7,7 @@ Each enabled element has a viewport which describes how the image should be rend
 * pixelReplication - false if the image smooth / interpolation should be used when zoomed in on the image or false if pixel replication should be used.
 * hflip - true if the image is flipped horizontally.  Default is false
 * vflip - true if the image is flipped vertically.  Default is false
-* rotate - the rotation of the image (90 degree increments).  Default is 0
+* rotation - the rotation of the image (90 degree increments).  Default is 0
 
 In the future, support will be added for the following
 * pseudo color tables (for PET / MRI)
