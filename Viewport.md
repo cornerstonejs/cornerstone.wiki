@@ -5,9 +5,10 @@ Each enabled element has a viewport which describes how the image should be rend
 * voi - an object with properties windowWidth and windowCenter.
 * invert - true if the image should be inverted, false if not.  
 * pixelReplication - false if the image smooth / interpolation should be used when zoomed in on the image or false if pixel replication should be used.
+* hflip - true if the image is flipped horizontally.  Default is false
+* vflip - true if the image is flipped vertically.  Default is false
+* rotate - the rotation of the image (90 degree increments).  Default is 0
 
 In the future, support will be added for the following
-* rotation
-* horizontal and vertical flip
 * pseudo color tables (for PET / MRI)
 
