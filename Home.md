@@ -23,7 +23,7 @@ _Enable/Disable_
 
 _Drawing_
 * [draw](draw-api)
-* [invalided](invalidate-api)
+* [invalidate](invalidate-api)
 * [invalidateImageId](invalidateImageId-api)
 * [drawInvalided](drawInvalidated-api)
 
