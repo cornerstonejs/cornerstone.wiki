@@ -25,7 +25,7 @@ _Drawing_
 * [draw](draw-api)
 * [invalidate](invalidate-api)
 * [invalidateImageId](invalidateImageId-api)
-* [drawInvalided](drawInvalidated-api)
+* [drawInvalidated](drawInvalidated-api)
 
 _Loading Images and Cache Management_
 * [loadImage](loadImage-api)
