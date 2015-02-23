@@ -15,11 +15,16 @@ _Events_
 * [CornerstoneNewImage Event](CornerstoneNewImage-Event)
 * [CornerstoneImageLoaded Event](CornerstoneImageLoaded-Event)
 * [CornerstoneImageLoadProgress Event](CornerstoneImageLoadProgress-Event)
-
+* [CornerstoneElementDisabled Event](CornerstoneElementDisabled-Event)
 
 _Enable/Disable_
 * [enable](enable-api)
 * [disable](disable-api)
+
+_Drawing_
+* [draw](draw-api)
+* [drawInvalided](drawInvalidated-api)
+* [invalidateImageId](invalidateImageId-api)
 
 _Loading Images and Cache Management_
 * [loadImage](loadImage-api)
@@ -27,6 +32,7 @@ _Loading Images and Cache Management_
 * [setMaximumSizeBytes](setMaximumSizeBytes-api)
 * [getCacheInfo](getCacheInfo-api)
 * [purgeCache](purgeCache-api)
+* [removeImagePromise](removeImagePromise-api)
 
 _Viewport_
 * [displayImage](displayImage-api)
