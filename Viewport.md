@@ -4,7 +4,7 @@ Each enabled element has a viewport which describes how the image should be rend
 * translation - an object with properties x and y which describe the translation to apply in the pixel coordinate system.  Note that the image is initially displayed centered in the enabled element with a x and y translation of 0 and 0 respectively.
 * voi - an object with properties windowWidth and windowCenter.
 * invert - true if the image should be inverted, false if not.  
-* pixelReplication - false if the image smooth / interpolation should be used when zoomed in on the image or false if pixel replication should be used.
+* pixelReplication - true if the image smooth / interpolation should be used when zoomed in on the image or false if pixel replication should be used.
 * hflip - true if the image is flipped horizontally.  Default is false
 * vflip - true if the image is flipped vertically.  Default is false
 * rotation - the rotation of the image (90 degree increments).  Default is 0
