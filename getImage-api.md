@@ -5,4 +5,4 @@ The getImage api call is used to access the image currently displayed in an enab
 Parameters:
 * element - the DOM element to get the viewport from
 
-Returns: An image object
+Returns: An [image object](image)
