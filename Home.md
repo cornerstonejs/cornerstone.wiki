@@ -34,6 +34,7 @@ _Loading Images and Cache Management_
 * [getCacheInfo](getCacheInfo-api)
 * [purgeCache](purgeCache-api)
 * [removeImagePromise](removeImagePromise-api)
+* [getImage](getImage-api)
 
 _Viewport_
 * [displayImage](displayImage-api)
@@ -67,7 +68,6 @@ These API's are used internally by cornerstone and not intended to be called ext
 * [getImagePromise](getImagePromise-api)
 * [storedPixelDataToCanvasImageData](storedPixelDataToCanvasImageData-api)
 * [storedColorPixelDataToCanvasImageData](storedColorPixelDataToCanvasImageData-api)
-* [ieVersion](ieVersion-api)
 * [generateLut](generateLut-api)
 * [drawImage](drawImage-api)
 * [event](event-api)
