@@ -43,6 +43,7 @@ _Viewport_
 * [fitToWindow](fitToWindow-api)
 * [updateImage](updateImage-api)
 * [resize](resize-api)
+* [getDefaultViewportForImage](getDefaultViewportForImage-api)
 
 Coordinates
 * [pageToPixel](pageToPixel-api)
