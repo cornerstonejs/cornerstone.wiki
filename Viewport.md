@@ -8,6 +8,8 @@ Each enabled element has a viewport which describes how the image should be rend
 * hflip - true if the image is flipped horizontally.  Default is false
 * vflip - true if the image is flipped vertically.  Default is false
 * rotation - the rotation of the image (90 degree increments).  Default is 0
+* modalityLUT - the modality LUT to apply or undefined if none
+* voiLUT - the VOI LUT to apply or undefined if none 
 
 In the future, support will be added for the following
 * pseudo color tables (for PET / MRI)
