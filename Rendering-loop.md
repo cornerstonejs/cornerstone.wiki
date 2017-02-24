@@ -14,5 +14,5 @@ This means that:
   * cornerstone.draw() and cornerstone.invalidate() no longer trigger immediate rendering the viewport, instead, it flags the image as needing re-rendering;
   * each cornerstone element register its own RAF loop;
   * if the rendering time exceeds 16 ms on a 60 Hz system, rendering frames are skipped;
-  * only on render per frame is possible, even if render time us <<< the 16 ms;
+  * only on render per frame is possible, even if render time is much lower than 16 ms;
   * all interactions (pan, zoom, etc.) are combined and rendered in the next frame.
