@@ -8,6 +8,7 @@ This wiki is intended to be used as a reference for the concepts and API's in co
 * [Viewport](viewport)
 * [Pixel Coordinate System](pixel-coordinate-system)
 * [Architecture](architecture)
+* [Rendering loop](Rendering-loop)
 
 ## API Reference
 _Events_
