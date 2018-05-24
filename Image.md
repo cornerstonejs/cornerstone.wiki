@@ -11,10 +11,10 @@ The image object describes the image that is to be rendered.
 * getImageData - a function that returns a canvas imageData object for the image.  This is only needed for color images
 * getCanvas - a function that returns a canvas element with the image loaded into it.  This is only needed for color images.
 * getImage - a function that returns a JavaScript Image object with the image data.  This is optional and typically used for images encoded in standard web JPEG and PNG formats
-* rows - number of rows in the image.  This is the same as height but duplicated for convenience
-* columns - number of columns in the image.  This is the same as width but duplicated for convenience
-* height - the height of the mage.  This is the same as rows but duplicated for convenience
-* width - the width of the image.  This is the same as columns but duplicated for convenience
+* rows - number of rows in the image.  This is the same value as height but replicated for convenience
+* columns - number of columns in the image.  This is the same as width but replicated for convenience
+* height - the height of the image.  This is the same value as rows but replicated for convenience
+* width - the width of the image.  This is the same value as columns but replicated for convenience
 * color - true if pixel data is RGB, false if grayscale
 * columnPixelSpacing - horizontal distance between the middle of each pixel (or width of each pixel) in mm or undefined if not known
 * rowPixelSpacing - vertical distance between the middle of each pixel (or heigh of each pixel) in mm or undefined if not known
