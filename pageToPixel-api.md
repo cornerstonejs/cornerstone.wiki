@@ -5,7 +5,7 @@ The pageToPixel api call is used to convert page coordinates to pixel coordinate
 Parameters:
 * element - the DOM element with the enabled image
 * pageX - the x value in the page coordinate system
-* pageX - the y value in the page coordinate system
+* pageY - the y value in the page coordinate system
 
 Returns: Object with the following properties
 * x - The corresponding x value in the pixel coordinate system
